@@ -2,37 +2,60 @@
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
     xmlns:j.0="http://publications.europa.eu/ontology/cdm#"
     xmlns:owl="http://www.w3.org/2002/07/owl#"
-    xmlns:j.1="http://www.w3.org/2004/02/skos/core#"
-    xmlns:j.2="http://publications.europa.eu/ontology/cdm/cmr#" > 
-  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019">
-    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/celex/32016R0679.POR"/>
-    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2016.119.01.0001.01.POR"/>
-    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR"/>
-    <j.2:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">pt</j.2:lang>
-    <j.2:lang rdf:datatype="http://www.w3.org/2001/XMLSchema#language">por</j.2:lang>
-    <j.2:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-02-05T16:25:55.606+01:00</j.2:lastModificationDate>
+    xmlns:j.1="http://publications.europa.eu/ontology/cdm/cmr#" > 
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a">
+    <j.0:manifestation_official-journal_part_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0088</j.0:manifestation_official-journal_part_page_last>
+    <j.0:manifestation_manifests_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR"/>
+    <j.0:page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0001</j.0:page_first>
+    <j.0:manifestation_print_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0001</j.0:manifestation_print_page_first>
+    <j.0:manifestation_print_page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0088</j.0:manifestation_print_page_last>
+    <j.0:manifestation_official-journal_part_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">88</j.0:manifestation_official-journal_part_pages_total>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:manifestation_official-journal_part_is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">O</j.0:manifestation_official-journal_part_is_corrigendum_printer>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_official-journal_part"/>
+    <j.0:section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</j.0:section_oj>
+    <j.0:pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">88</j.0:pages_total>
+    <j.0:manifestation_type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:manifestation_type>
+    <j.0:manifestation_official-journal_part_natural_number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2016/679</j.0:manifestation_official-journal_part_natural_number>
+    <j.0:manifestation_part_of_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R.POR.pdfa1a"/>
+    <j.0:type rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdfa1a</j.0:type>
+    <j.0:manifestation_official-journal_part_subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:manifestation_official-journal_part_subsection_oj>
+    <j.0:part_of rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R.POR.pdfa1a"/>
+    <j.0:manifests rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR"/>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation_print"/>
+    <j.0:subsection_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a</j.0:subsection_oj>
+    <j.0:natural_number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2016/679</j.0:natural_number>
+    <j.0:page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:page_seq>
+    <j.0:manifestation_official-journal_part_volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:manifestation_official-journal_part_volume_oj>
+    <j.0:manifestation_official-journal_part_durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:manifestation_official-journal_part_durability>
+    <j.0:is_corrigendum_printer rdf:datatype="http://www.w3.org/2001/XMLSchema#string">O</j.0:is_corrigendum_printer>
+    <j.0:page_last rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0088</j.0:page_last>
+    <j.0:manifestation_official-journal_part_page_seq rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">1</j.0:manifestation_official-journal_part_page_seq>
+    <j.0:manifestation_print_pages_total rdf:datatype="http://www.w3.org/2001/XMLSchema#string">88</j.0:manifestation_print_pages_total>
+    <j.0:volume_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</j.0:volume_oj>
+    <j.0:manifestation_official-journal_part_page_first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0001</j.0:manifestation_official-journal_part_page_first>
+    <j.0:manifestation_official-journal_part_section_oj rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I</j.0:manifestation_official-journal_part_section_oj>
+    <j.0:durability rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DUR</j.0:durability>
   </rdf:Description>
-  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR">
-    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a"/>
-    <j.0:expression_belongs_to_work rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001"/>
-    <j.0:title>Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (Texto relevante para efeitos do EEE)</j.0:title>
-    <j.0:expression_uses_language rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
-    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.xhtml"/>
-    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
-    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001"/>
-    <j.0:expression_title>Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (Texto relevante para efeitos do EEE)</j.0:expression_title>
-    <j.0:uses rdf:resource="http://publications.europa.eu/resource/authority/language/POR"/>
-    <j.0:expression_manifested_by_manifestation rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.fmx4"/>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01/DOC_1">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2016.119.01.0001.01.POR.pdfa1a.l_11920160504pt00010088.pdf"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a.l_11920160504pt00010088.pdf"/>
+    <j.0:item_belongs_to_manifestation rdf:resource="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01"/>
+    <j.0:item_identifier>DOC_1</j.0:item_identifier>
+    <j.1:manifestationMimeType>application/pdf;type=pdfa1a</j.1:manifestationMimeType>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#item"/>
+    <j.0:belongs_to rdf:resource="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01"/>
+    <j.0:identifier>DOC_1</j.0:identifier>
   </rdf:Description>
-  <rdf:Description rdf:about="http://publications.europa.eu/resource/celex/32016R0679.POR">
-    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#expression"/>
-    <j.0:expression_title_short rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GDPR, RGPD, Proteção dos dados pessoais</j.0:expression_title_short>
-    <j.0:title_short rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GDPR, RGPD, Proteção dos dados pessoais</j.0:title_short>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01">
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/uriserv/OJ.L_.2016.119.01.0001.01.POR.pdfa1a"/>
+    <owl:sameAs rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a"/>
+    <j.0:manifestation_has_item rdf:resource="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01/DOC_1"/>
+    <j.1:lastModificationDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2016-05-04T07:57:10.662+02:00</j.1:lastModificationDate>
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
+    <j.0:has rdf:resource="http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01/DOC_1"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://publications.europa.eu/resource/authority/language/POR">
-    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#language"/>
-    <j.1:inScheme rdf:resource="http://publications.europa.eu/resource/authority/language"/>
-    <j.0:language_used_by_expression rdf:resource="http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR"/>
+  <rdf:Description rdf:about="http://publications.europa.eu/resource/oj/JOL_2016_119_R.POR.pdfa1a">
+    <rdf:type rdf:resource="http://publications.europa.eu/ontology/cdm#manifestation"/>
   </rdf:Description>
 </rdf:RDF>
