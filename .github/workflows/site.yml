@@ -32,6 +32,8 @@ jobs:
         run: uv run --locked ruff check .
       - name: Monta o site
         run: uv run --locked python site/construir.py
+      - name: PDF de estudo
+        run: uv run --locked python site/pdf.py _site/comparativo-brasil-portugal.pdf
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
