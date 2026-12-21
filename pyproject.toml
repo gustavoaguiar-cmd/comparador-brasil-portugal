@@ -5,6 +5,7 @@ description = "Contratação pública e proteção de dados: Brasil × Portugal,
 requires-python = ">=3.13"
 dependencies = [
     "httpx>=0.28,<1",
+    "markdown==3.10",
     "playwright>=1.50,<2",
 ]
 

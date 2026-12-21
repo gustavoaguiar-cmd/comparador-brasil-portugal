@@ -1,0 +1,49 @@
+{
+  "versao": "2026-12-21",
+  "nota": "Valores e prazos conferidos nos textos de fontes/. Portugal: CCP republicado pelo DL 177/2026 e Lei 71/2026. Brasil: Lei 14.133/2021 com os valores do Decreto 12.807/2025. Limiares europeus: Regulamento Delegado (UE) 2025/2152.",
+  "cambio_referencia": {
+    "brl_por_eur": 6.2,
+    "nota": "Aproximado, dezembro de 2026. Serve só para converter o valor digitado; ajuste à vontade."
+  },
+  "portugal": {
+    "ajuste_direto": { "obras": 150000, "bens_servicos": 75000, "artigos": { "obras": "art. 19.º, d)", "bens_servicos": "art. 20.º, n.º 1, d)" } },
+    "consulta_previa": { "obras": 1000000, "bens_servicos": 130000, "convidados": 3, "artigos": { "obras": "art. 19.º, c)", "bens_servicos": "art. 20.º, n.º 1, c)" } },
+    "ajuste_direto_simplificado": { "obras": 10000, "bens_servicos": 5000, "artigo": "art. 128.º, n.º 1" },
+    "consulta_previa_especial": { "teto": 2000000, "convidados": 5, "artigo": "arts. 127.º-A a 127.º-C" },
+    "limiares_ue": {
+      "obras": 5404000,
+      "bens_servicos_estado": 140000,
+      "bens_servicos_outras": 216000,
+      "artigo": "art. 474.º; Regulamento Delegado (UE) 2025/2152"
+    },
+    "prazos_dias_corridos": {
+      "concurso_sem_joue_bens_servicos": 6,
+      "concurso_sem_joue_obras": 14,
+      "concurso_sem_joue_obras_simples": 6,
+      "concurso_com_joue": 30,
+      "concurso_com_joue_reduzido": 15,
+      "artigos": "arts. 135.º, 136.º e 470.º, n.º 3"
+    },
+    "tribunal_de_contas": {
+      "visto_previo": 7500000,
+      "comunicacao": 950000,
+      "dias_sem_decisao": 45,
+      "artigos": "Lei 71/2026, arts. 55.º, 58.º e 91.º"
+    }
+  },
+  "brasil": {
+    "dispensa_valor": { "obras": 130984.20, "outros": 65492.11, "artigos": { "obras": "art. 75, I", "outros": "art. 75, II" } },
+    "contrato_verbal": { "teto": 13098.41, "artigo": "art. 95, § 2º" },
+    "prazos_dias_uteis": {
+      "bens_menor_preco": 8,
+      "bens_outros_criterios": 15,
+      "servicos_comuns_menor_preco": 10,
+      "servicos_especiais_menor_preco": 25,
+      "obras_comuns_menor_preco": 10,
+      "obras_especiais_menor_preco": 25,
+      "tecnica_e_preco": 35,
+      "artigo": "art. 55"
+    },
+    "pncp_dias_uteis": { "licitacao": 20, "contratacao_direta": 10, "artigo": "art. 94" }
+  }
+}

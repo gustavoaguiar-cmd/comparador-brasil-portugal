@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparador Brasil × Portugal · Contratação pública</title>
+<meta name="description" content="Simulador e comparativo da contratação pública no Brasil (Lei 14.133/2021) e em Portugal (Código dos Contratos Públicos, revisto em 2026), com o artigo de cada lei.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="largura">
+    <a class="marca" href="./">Comparador <span>Brasil × Portugal</span></a>
+    <nav>
+      <a href="#simulador">Simulador</a>
+      <a href="#diferencas">Diferenças</a>
+      <a href="#comparativo">Comparativo</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="abertura largura">
+  <h1>Contratação pública no Brasil e em Portugal, lado a lado</h1>
+  <p>Diga o que vai contratar e por quanto. O simulador mostra o caminho em cada país — procedimento, prazo mínimo,
+  controlo do tribunal de contas e publicação — sempre com o artigo da lei. Pela <strong>Lei 14.133/2021</strong> e pelo
+  <strong>Código dos Contratos Públicos</strong> revisto pelo Decreto-Lei 177/2026.</p>
+</section>
+
+<section id="simulador" class="largura">
+  <form id="form" class="cartao formulario" autocomplete="off">
+    <div class="campo largo">
+      <label for="objeto">O que vai contratar?</label>
+      <select id="objeto" name="objeto">
+        <option value="bens">Compra de bens</option>
+        <option value="servicos">Serviços</option>
+        <option value="servicos_intelectuais">Serviços intelectuais (consultoria, projetos, estudos)</option>
+        <option value="obras">Obra (empreitada de obras públicas)</option>
+      </select>
+    </div>
+    <div class="campo">
+      <label for="valor">Valor estimado, sem impostos</label>
+      <div class="valor">
+        <input id="valor" name="valor" type="text" inputmode="decimal" value="100000" aria-describedby="ajuda-valor">
+        <select id="moeda" name="moeda" aria-label="Moeda">
+          <option value="EUR">€</option>
+          <option value="BRL">R$</option>
+        </select>
+      </div>
+      <small id="ajuda-valor">Câmbio usado: <input id="cambio" name="cambio" type="text" inputmode="decimal" value="6,20" aria-label="Reais por euro"> R$ por €</small>
+    </div>
+    <div class="campo">
+      <label for="complexidade">É um objeto comum?</label>
+      <select id="complexidade" name="complexidade">
+        <option value="comum">Sim, de mercado</option>
+        <option value="especial">Não, especial ou complexo</option>
+      </select>
+    </div>
+    <div class="campo">
+      <label for="situacao">Alguma situação especial?</label>
+      <select id="situacao" name="situacao">
+        <option value="nenhuma">Nenhuma</option>
+        <option value="urgencia">Urgência / emergência</option>
+        <option value="exclusivo">Fornecedor exclusivo</option>
+        <option value="deserta">Procedimento anterior sem propostas</option>
+      </select>
+    </div>
+    <fieldset class="campo largo portugal">
+      <legend>Só para Portugal</legend>
+      <div class="dupla">
+        <label>Entidade
+          <select id="entidadePT" name="entidadePT">
+            <option value="outra">Autarquia, instituto ou outra</option>
+            <option value="estado">Estado (administração central)</option>
+          </select>
+        </label>
+        <label>Enquadramento
+          <select id="enquadramentoPT" name="enquadramentoPT">
+            <option value="nenhum">Nenhum em especial</option>
+            <option value="digital">Informática, software ou cloud</option>
+            <option value="fundos_europeus">Projeto com fundos europeus</option>
+            <option value="habitacao">Habitação pública ou de custos controlados</option>
+            <option value="saude_social">Saúde, cuidados continuados ou apoio social</option>
+          </select>
+        </label>
+      </div>
+    </fieldset>
+  </form>
+
+  <p id="resumo" class="resumo" aria-live="polite"></p>
+
+  <div class="resultado">
+    <article class="cartao lado pt" aria-labelledby="t-pt">
+      <h2 id="t-pt"><span class="bandeira">PT</span> Portugal</h2>
+      <div id="r-portugal"></div>
+    </article>
+    <article class="cartao lado br" aria-labelledby="t-br">
+      <h2 id="t-br"><span class="bandeira">BR</span> Brasil</h2>
+      <div id="r-brasil"></div>
+    </article>
+  </div>
+  <p class="nota">Ferramenta de estudo e comparação; não substitui a leitura da lei nem aconselhamento jurídico. Regras e
+  valores em <a href="regras.json">regras.json</a>, versão de <span id="versao"></span>.</p>
+</section>
+
+<section id="diferencas" class="largura">
+  <h2 class="secao">Cinco diferenças que importam</h2>
+  <div class="grade">
+    <a class="cartao dica" href="comparativo/procedimentos-e-valores.html">
+      <strong>O que escolhe o procedimento</strong>
+      <span>No Brasil, o objeto (pregão para o que é comum). Em Portugal, o valor estimado.</span>
+    </a>
+    <a class="cartao dica" href="comparativo/recursos-execucao-controle.html#12-controle-externo-tcu-tribunal-de-contas">
+      <strong>Visto prévio</strong>
+      <span>Em Portugal, contratos a partir de 7,5 M€ só produzem efeitos com visto do Tribunal de Contas. No Brasil não há visto.</span>
+    </a>
+    <a class="cartao dica" href="comparativo/procedimentos-e-valores.html#4-como-cada-lei-evita-o-fracionamento">
+      <strong>Limite por fornecedor</strong>
+      <span>Portugal impede convidar quem já recebeu ajustes diretos até o limite nos últimos três anos.</span>
+    </a>
+    <a class="cartao dica" href="comparativo/prazos-julgamento-habilitacao.html#6-prazos-mínimos-para-propostas">
+      <strong>Prazos</strong>
+      <span>Brasil conta em dias úteis, pelo critério de julgamento. Portugal conta em dias corridos, pela publicidade europeia.</span>
+    </a>
+    <a class="cartao dica" href="comparativo/recursos-execucao-controle.html#12-controle-externo-tcu-tribunal-de-contas">
+      <strong>Responsabilidade do gestor</strong>
+      <span>A Lei 71/2026 exige dolo ou culpa grave e presume boa-fé de quem segue jurisprudência ou parecer fundamentado.</span>
+    </a>
+  </div>
+</section>
+
+<section id="comparativo" class="largura">
+  <h2 class="secao">Comparativo tema por tema</h2>
+  <ul class="temas">
+    <li><a href="comparativo/ambito-principios-planejamento.html">Âmbito, princípios e planeamento</a><span>Quem está sujeito, princípios, ETP × decisão de contratar, preço base</span></li>
+    <li><a href="comparativo/procedimentos-e-valores.html">Procedimentos e limites de valor</a><span>Modalidades, ajuste direto, consulta prévia, dispensa, limiares europeus</span></li>
+    <li><a href="comparativo/prazos-julgamento-habilitacao.html">Prazos, julgamento e habilitação</a><span>Prazos mínimos, critérios, impedimentos, preço anormalmente baixo</span></li>
+    <li><a href="comparativo/recursos-execucao-controle.html">Recursos, execução e tribunais de contas</a><span>Impugnações, modificação do contrato, sanções, TCU × Tribunal de Contas, PNCP × BASE</span></li>
+    <li><a href="comparativo/protecao-de-dados.html">Proteção de dados</a><span>LGPD × RGPD × Lei 58/2019, adequação mútua Brasil–UE</span></li>
+  </ul>
+</section>
+
+<section id="sobre" class="largura sobre">
+  <h2 class="secao">Sobre</h2>
+  <p>Projeto aberto de <strong>Gustavo de Antonio Aguiar</strong>, advogado com atuação em licitações e contratos públicos
+  no Brasil. Os textos oficiais são baixados automaticamente das fontes públicas (Diário da República, Serviço de
+  Publicações da UE, Câmara dos Deputados) e guardados com data e SHA-256 no
+  <a href="https://github.com/gustavoaguiar-cmd/comparador-brasil-portugal">repositório</a>.</p>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="largura">
+    <span>Comparador Brasil × Portugal · código aberto (MIT)</span>
+    <a href="https://github.com/gustavoaguiar-cmd/comparador-brasil-portugal">GitHub</a>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
