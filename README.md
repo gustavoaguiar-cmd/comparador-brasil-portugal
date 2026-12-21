@@ -2,8 +2,10 @@
 
 **Contratação pública e proteção de dados, lei a lei, nos dois países.**
 
-> Projeto em construção. Os textos oficiais já estão em [`fontes/`](fontes) e o primeiro tema do comparativo,
-> [procedimentos e limites de valor](docs/comparativo/procedimentos-e-valores.md), está em revisão.
+**No ar:** [gustavoaguiar-cmd.github.io/comparador-brasil-portugal](https://gustavoaguiar-cmd.github.io/comparador-brasil-portugal/)
+— simulador, comparativo tema por tema e [PDF de estudo](https://gustavoaguiar-cmd.github.io/comparador-brasil-portugal/comparativo-brasil-portugal.pdf).
+
+> O comparativo está completo em rascunho e em revisão jurídica do autor. Os textos oficiais ficam em [`fontes/`](fontes).
 
 ## A ideia
 
