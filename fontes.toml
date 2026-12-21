@@ -36,12 +36,12 @@ url = "https://data.dre.pt/eli/lei/58/2019/08/08/p/dre/pt/pdf"
 
 # ---------------------------------------------------------------- União Europeia
 # Pelo Cellar, a interface oficial do Serviço de Publicações da UE para acesso automatizado
-# (o site eur-lex.europa.eu não atende programas).
+# (o site eur-lex.europa.eu não atende programas): o PDF em português publicado no Jornal Oficial.
 [[fonte]]
 id = "diretiva_2014_24"
 pais = "ue"
 nome = "Diretiva 2014/24/UE (contratos públicos)"
-url = "https://publications.europa.eu/resource/celex/32014L0024"
+url = "http://publications.europa.eu/resource/cellar/aa61f069-b654-11e3-86f9-01aa75ed71a1.0019.01/DOC_1"
 aceita = "application/pdf"
 idioma = "por"
 
@@ -49,7 +49,7 @@ idioma = "por"
 id = "rgpd"
 pais = "ue"
 nome = "Regulamento (UE) 2016/679 (RGPD)"
-url = "http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a"
+url = "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01/DOC_1"
 aceita = "application/pdf"
 
 # ---------------------------------------------------------------- Brasil
