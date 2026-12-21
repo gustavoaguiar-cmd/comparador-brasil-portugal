@@ -123,7 +123,7 @@ function serie(caixa, D) {
     svg.append(s("line", { x1: esq, x2: W - dir, y1: y(t / 4), y2: y(t / 4), stroke: "var(--grade)" }));
     svg.append(s("text", { x: esq - 6, y: y(t / 4) + 4, "text-anchor": "end", class: "eixo" }, `${t * 25}%`));
   }
-  meses.forEach((m, i) => { if (i % 3 === 0 || i === meses.length - 1) svg.append(s("text", { x: x(i), y: base + 18, "text-anchor": "middle", class: "eixo" }, `${m.slice(5)}/${m.slice(2, 4)}`)); });
+  meses.forEach((m, i) => { if ((i % 3 === 0 && i < meses.length - 2) || i === meses.length - 1) svg.append(s("text", { x: x(i), y: base + 18, "text-anchor": "middle", class: "eixo" }, `${m.slice(5)}/${m.slice(2, 4)}`)); });
   const ultimo = Object.fromEntries(series.map(([p]) => [p, partes[p][meses.at(-1)].direta / partes[p][meses.at(-1)].total]));
   const maiorUltimo = Math.max(...Object.values(ultimo));
   for (const [p, nome, cor] of series) {
