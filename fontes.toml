@@ -1,28 +1,38 @@
-# Fontes oficiais baixadas por coleta/leis.py. `renderizar = true`: a página monta o texto com
-# JavaScript (Diário da República), então é aberta num navegador sem janela. Endereços conferidos à mão; quando uma lei muda,
+# Fontes oficiais baixadas por coleta/leis.py. Endereços conferidos à mão; quando uma lei muda,
 # o endereço continua o mesmo e o manifesto registra a data e o SHA-256 da versão baixada.
 
 # ---------------------------------------------------------------- Portugal
+# Pelo identificador europeu ELI do Diário da República, que leva ao PDF oficial publicado.
+# (As páginas de diariodarepublica.pt montam o texto com JavaScript e não servem para programas.)
 [[fonte]]
-id = "ccp_consolidado"
+id = "dl_177_2026_ccp_republicado"
 pais = "pt"
-nome = "Código dos Contratos Públicos (versão consolidada)"
-url = "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475"
-renderizar = true
+nome = "Decreto-Lei 177/2026 (revisão do CCP, com o Código republicado)"
+url = "https://data.dre.pt/eli/dec-lei/177/2026/09/04/p/dre/pt/pdf"
 
 [[fonte]]
 id = "lei_71_2026_tribunal_de_contas"
 pais = "pt"
 nome = "Lei 71/2026 (Organização e Processo do Tribunal de Contas)"
-url = "https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005"
-renderizar = true
+url = "https://data.dre.pt/eli/lei/71/2026/12/18/p/dre/pt/pdf"
+
+[[fonte]]
+id = "lei_30_2021_medidas_especiais"
+pais = "pt"
+nome = "Lei 30/2021 (medidas especiais de contratação pública)"
+url = "https://data.dre.pt/eli/lei/30/2021/05/21/p/dre/pt/pdf"
+
+[[fonte]]
+id = "dl_112_2025"
+pais = "pt"
+nome = "Decreto-Lei 112/2025 (altera a Lei 30/2021 e o CCP)"
+url = "https://data.dre.pt/eli/dec-lei/112/2025/10/23/p/dre/pt/pdf"
 
 [[fonte]]
 id = "lei_58_2019_protecao_dados"
 pais = "pt"
 nome = "Lei 58/2019 (execução do RGPD)"
-url = "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
-renderizar = true
+url = "https://data.dre.pt/eli/lei/58/2019/08/08/p/dre/pt/pdf"
 
 # ---------------------------------------------------------------- União Europeia
 # Pelo Cellar, a interface oficial do Serviço de Publicações da UE para acesso automatizado
@@ -32,16 +42,15 @@ id = "diretiva_2014_24"
 pais = "ue"
 nome = "Diretiva 2014/24/UE (contratos públicos)"
 url = "https://publications.europa.eu/resource/celex/32014L0024"
-aceita = "application/xhtml+xml"
+aceita = "application/pdf"
 idioma = "por"
 
 [[fonte]]
 id = "rgpd"
 pais = "ue"
 nome = "Regulamento (UE) 2016/679 (RGPD)"
-url = "https://publications.europa.eu/resource/celex/32016R0679"
-aceita = "application/xhtml+xml"
-idioma = "por"
+url = "http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a"
+aceita = "application/pdf"
 
 # ---------------------------------------------------------------- Brasil
 [[fonte]]
@@ -86,22 +95,3 @@ id = "teste_dados_gov_ocds"
 pais = "dados"
 nome = "dados.gov.pt: conjunto OCDS do Portal BASE (teste de acesso)"
 url = "https://dados.gov.pt/api/1/datasets/ocds-portal-base-www-base-gov-pt/"
-
-# ---------------------------------------------------------------- Testes de formatos alternativos
-[[fonte]]
-id = "teste_rgpd_pdf"
-pais = "teste"
-nome = "RGPD em PDF (manifestação do Jornal Oficial)"
-url = "http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a"
-
-[[fonte]]
-id = "teste_lei58_eli"
-pais = "teste"
-nome = "Lei 58/2019 pelo identificador ELI"
-url = "https://data.dre.pt/eli/lei/58/2019/08/08/p/dre/pt/html"
-
-[[fonte]]
-id = "teste_lei58_eli_pdf"
-pais = "teste"
-nome = "Lei 58/2019 pelo identificador ELI (PDF)"
-url = "https://data.dre.pt/eli/lei/58/2019/08/08/p/dre/pt/pdf"
