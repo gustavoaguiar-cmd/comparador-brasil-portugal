@@ -1,0 +1,36 @@
+name: Coletar leis
+
+# Baixa os textos oficiais das leis (fontes.toml) e grava no repositório, com o manifesto
+# de versões. Roda pelo botão "Run workflow" e toda segunda-feira, para pegar alterações.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coletar-leis
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run python -m coleta.leis
+      - name: Gravar o que mudou
+        run: |
+          git config user.name "Gustavo"
+          git config user.email "ceticonv@gmail.com"
+          git add fontes
+          if git diff --cached --quiet; then
+            echo "Nenhuma fonte mudou."
+          else
+            git commit -m "Fontes: textos oficiais atualizados ($(date -u +%Y-%m-%d))"
+            git push
+          fi

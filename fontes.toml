@@ -1,0 +1,78 @@
+# Fontes oficiais baixadas por coleta/leis.py. Endereços conferidos à mão; quando uma lei muda,
+# o endereço continua o mesmo e o manifesto registra a data e o SHA-256 da versão baixada.
+
+# ---------------------------------------------------------------- Portugal
+[[fonte]]
+id = "ccp_consolidado"
+pais = "pt"
+nome = "Código dos Contratos Públicos (versão consolidada)"
+url = "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475"
+
+[[fonte]]
+id = "lei_71_2026_tribunal_de_contas"
+pais = "pt"
+nome = "Lei 71/2026 (Organização e Processo do Tribunal de Contas)"
+url = "https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005"
+
+[[fonte]]
+id = "lei_58_2019_protecao_dados"
+pais = "pt"
+nome = "Lei 58/2019 (execução do RGPD)"
+url = "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
+
+# ---------------------------------------------------------------- União Europeia
+[[fonte]]
+id = "diretiva_2014_24"
+pais = "ue"
+nome = "Diretiva 2014/24/UE (contratos públicos)"
+url = "https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32014L0024"
+
+[[fonte]]
+id = "rgpd"
+pais = "ue"
+nome = "Regulamento (UE) 2016/679 (RGPD)"
+url = "https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32016R0679"
+
+# ---------------------------------------------------------------- Brasil
+[[fonte]]
+id = "lei_14133"
+pais = "br"
+nome = "Lei 14.133/2021 (licitações e contratos)"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+
+[[fonte]]
+id = "lgpd"
+pais = "br"
+nome = "Lei 13.709/2018 (LGPD)"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+
+[[fonte]]
+id = "lei_8443_tcu"
+pais = "br"
+nome = "Lei 8.443/1992 (Lei Orgânica do TCU)"
+url = "https://www.planalto.gov.br/ccivil_03/leis/l8443.htm"
+
+[[fonte]]
+id = "constituicao"
+pais = "br"
+nome = "Constituição Federal"
+url = "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+
+# ---------------------------------------------------------------- Portais de dados (teste de acesso)
+[[fonte]]
+id = "teste_pncp_api"
+pais = "dados"
+nome = "PNCP: API de consulta (teste de acesso)"
+url = "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=20261201&dataFinal=20261201&codigoModalidadeContratacao=6&pagina=1&tamanhoPagina=10"
+
+[[fonte]]
+id = "teste_base_portal"
+pais = "dados"
+nome = "Portal BASE (teste de acesso)"
+url = "https://www.base.gov.pt/"
+
+[[fonte]]
+id = "teste_dados_gov_ocds"
+pais = "dados"
+nome = "dados.gov.pt: conjunto OCDS do Portal BASE (teste de acesso)"
+url = "https://dados.gov.pt/api/1/datasets/ocds-portal-base-www-base-gov-pt/"

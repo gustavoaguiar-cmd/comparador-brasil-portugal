@@ -1,0 +1,16 @@
+[project]
+name = "comparador-brasil-portugal"
+version = "0.1.0"
+description = "Contratação pública e proteção de dados: Brasil × Portugal, lei a lei"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28,<1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14",
+]
+
+[tool.ruff]
+line-length = 120
