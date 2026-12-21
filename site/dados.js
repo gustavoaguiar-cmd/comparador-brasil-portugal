@@ -124,6 +124,8 @@ function serie(caixa, D) {
     svg.append(s("text", { x: esq - 6, y: y(t / 4) + 4, "text-anchor": "end", class: "eixo" }, `${t * 25}%`));
   }
   meses.forEach((m, i) => { if (i % 3 === 0 || i === meses.length - 1) svg.append(s("text", { x: x(i), y: base + 18, "text-anchor": "middle", class: "eixo" }, `${m.slice(5)}/${m.slice(2, 4)}`)); });
+  const ultimo = Object.fromEntries(series.map(([p]) => [p, partes[p][meses.at(-1)].direta / partes[p][meses.at(-1)].total]));
+  const maiorUltimo = Math.max(...Object.values(ultimo));
   for (const [p, nome, cor] of series) {
     const v = meses.map((m) => partes[p][m].direta / partes[p][m].total);
     svg.append(s("polyline", { points: v.map((q, i) => `${x(i)},${y(q)}`).join(" "), fill: "none", stroke: cor, "stroke-width": 2, "stroke-linejoin": "round" }));
@@ -132,7 +134,7 @@ function serie(caixa, D) {
       comDica(alvo, `${nome}, ${meses[i]}: ${pct(q)} (${num.format(partes[p][meses[i]].direta)} de ${num.format(partes[p][meses[i]].total)})`);
       svg.append(s("circle", { cx: x(i), cy: y(q), r: 3, fill: cor, "pointer-events": "none" }), alvo);
     });
-    svg.append(s("text", { x: x(meses.length - 1) - 4, y: y(v.at(-1)) - 9, "text-anchor": "end" }, pct(v.at(-1))));
+    svg.append(s("text", { x: x(meses.length - 1) - 6, y: y(v.at(-1)) + (v.at(-1) === maiorUltimo ? -10 : 18), "text-anchor": "end" }, pct(v.at(-1))));
   }
   caixa.append(svg);
 }
