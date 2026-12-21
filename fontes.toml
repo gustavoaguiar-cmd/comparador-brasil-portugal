@@ -42,15 +42,14 @@ id = "diretiva_2014_24"
 pais = "ue"
 nome = "Diretiva 2014/24/UE (contratos públicos)"
 url = "http://publications.europa.eu/resource/cellar/aa61f069-b654-11e3-86f9-01aa75ed71a1.0019.01/DOC_1"
-aceita = "application/pdf"
-idioma = "por"
+formato = "pdf"
 
 [[fonte]]
 id = "rgpd"
 pais = "ue"
 nome = "Regulamento (UE) 2016/679 (RGPD)"
 url = "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0019.01/DOC_1"
-aceita = "application/pdf"
+formato = "pdf"
 
 # ---------------------------------------------------------------- Brasil
 # Pelo texto atualizado (compilado) que o Centro de Documentação da Câmara dos Deputados
