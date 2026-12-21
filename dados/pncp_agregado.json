@@ -1,0 +1,2377 @@
+{
+ "metodo": "pncp_navegador.js",
+ "contagens": [
+  {
+   "mes": "2025-01",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 78
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 1
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 4
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 1632
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 145
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 21418
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 883
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 35630
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 16064
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 27
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 37
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1194
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 16
+  },
+  {
+   "mes": "2025-01",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 0
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 70
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 8
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 2621
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 177
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 29220
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 983
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 58573
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 24721
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 28
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 32
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1669
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 18
+  },
+  {
+   "mes": "2025-02",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 1
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 75
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 1
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 11
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 3252
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 192
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 30058
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 930
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 58796
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 20386
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 40
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 61
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1914
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 24
+  },
+  {
+   "mes": "2025-03",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 0
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 91
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 2
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 17
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 3628
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 192
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 33157
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 946
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 66667
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 19575
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 14
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 57
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1878
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 26
+  },
+  {
+   "mes": "2025-04",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 1
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 113
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 19
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 3644
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 236
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 35769
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 1036
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 65944
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 21291
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 22
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 77
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1976
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 25
+  },
+  {
+   "mes": "2025-05",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 39
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 81
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 1
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 21
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 3661
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 231
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 33176
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 811
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 59941
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 22302
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 19
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 76
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1807
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 19
+  },
+  {
+   "mes": "2025-06",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 2
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 124
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 16
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 4729
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 297
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 39406
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 1049
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 66437
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 25590
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 23
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 78
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2123
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 32
+  },
+  {
+   "mes": "2025-07",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 1
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 113
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 22
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 4674
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 303
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 37066
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 898
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 63401
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 25870
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 33
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 72
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1791
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 36
+  },
+  {
+   "mes": "2025-08",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 4
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 147
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 2
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 17
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 4859
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 346
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 38292
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 837
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 65495
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 23233
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 57
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 74
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1858
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 34
+  },
+  {
+   "mes": "2025-09",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 2
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 152
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 1
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 8
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5507
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 336
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 38540
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 907
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 69266
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 22358
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 25
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 60
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2011
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 35
+  },
+  {
+   "mes": "2025-10",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 10
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 156
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 8
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5113
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 294
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 33838
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 937
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 57837
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 20040
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 33
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 43
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1749
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 69
+  },
+  {
+   "mes": "2025-11",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 8
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 107
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 10
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 4838
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 337
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 26670
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 757
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 49930
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 19892
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 18
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 33
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1640
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 20
+  },
+  {
+   "mes": "2025-12",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 4
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 88
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 20
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 4504
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 238
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 23759
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 888
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 36081
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 19203
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 37
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 58
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1649
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 33
+  },
+  {
+   "mes": "2026-01",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 44
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 101
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 11
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5678
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 338
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 26412
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 712
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 49733
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 25197
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 28
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 46
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1959
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 22
+  },
+  {
+   "mes": "2026-02",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 4
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 130
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 21
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 6469
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 363
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 35692
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 905
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 72042
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 26021
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 44
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 43
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2417
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 42
+  },
+  {
+   "mes": "2026-03",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 3
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 120
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 21
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5925
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 335
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 30614
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 788
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 60465
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 22101
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 31
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 35
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2055
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 29
+  },
+  {
+   "mes": "2026-04",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 12
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 143
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 3
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 19
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 6631
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 391
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 33188
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 828
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 71862
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 23652
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 26
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 43
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2162
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 44
+  },
+  {
+   "mes": "2026-05",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 12
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 128
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 2
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 22
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 6253
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 348
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 31048
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 746
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 59076
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 25903
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 42
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 41
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1953
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 26
+  },
+  {
+   "mes": "2026-06",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 14
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 186
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 85
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 6057
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 318
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 35734
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 863
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 60059
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 28191
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 51
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 41
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2232
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 33
+  },
+  {
+   "mes": "2026-07",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 15
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 177
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 11
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5472
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 291
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 33640
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 841
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 60919
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 25703
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 26
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 32
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 2052
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 37
+  },
+  {
+   "mes": "2026-08",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 8
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 166
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 8
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5105
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 312
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 33200
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 741
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 58075
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 22577
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 24
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 25
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1920
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 44
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 9
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 170
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 1
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 10
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 5214
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 261
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 31605
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 626
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 58515
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 20575
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 13
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 24
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1860
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 35
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 16
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "total": 172
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "total": 0
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "total": 16
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "total": 4789
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "total": 264
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "total": 31946
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "total": 701
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "total": 58670
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "total": 19903
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "total": 29
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "total": 24
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "total": 1705
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "total": 48
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "total": 21
+  }
+ ],
+ "por_modalidade": [
+  {
+   "mes": "2026-09",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "n": 166,
+   "amostra": 166,
+   "valor": 194835346,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "n": 8,
+   "amostra": 8,
+   "valor": 17638786,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "n": 5105,
+   "amostra": 1000,
+   "valor": 35320733233,
+   "exato": false
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "n": 312,
+   "amostra": 312,
+   "valor": 5840802272,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "n": 33200,
+   "amostra": 1000,
+   "valor": 64211857972,
+   "exato": false
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "n": 741,
+   "amostra": 741,
+   "valor": 1009926868,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "n": 58075,
+   "amostra": 1000,
+   "valor": 6520837543,
+   "exato": false
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "n": 22577,
+   "amostra": 1000,
+   "valor": 69640789672,
+   "exato": false
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "n": 24,
+   "amostra": 24,
+   "valor": 4349725,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "n": 25,
+   "amostra": 25,
+   "valor": 6398003,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "n": 1920,
+   "amostra": 1000,
+   "valor": 7940824545,
+   "exato": false
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "n": 44,
+   "amostra": 44,
+   "valor": 29707495,
+   "exato": true
+  },
+  {
+   "mes": "2026-09",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "n": 9,
+   "amostra": 9,
+   "valor": 113450938,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "n": 170,
+   "amostra": 170,
+   "valor": 540406737,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 2,
+   "nome": "Diálogo Competitivo",
+   "n": 1,
+   "amostra": 1,
+   "valor": 99800,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "n": 10,
+   "amostra": 10,
+   "valor": 18880278,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "n": 5214,
+   "amostra": 1000,
+   "valor": 27164541828,
+   "exato": false
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "n": 261,
+   "amostra": 261,
+   "valor": 34485435944,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "n": 31605,
+   "amostra": 1000,
+   "valor": 96742321906,
+   "exato": false
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "n": 626,
+   "amostra": 626,
+   "valor": 2066288784,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "n": 58515,
+   "amostra": 1000,
+   "valor": 9530596645,
+   "exato": false
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "n": 20575,
+   "amostra": 1000,
+   "valor": 4719299930,
+   "exato": false
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "n": 13,
+   "amostra": 13,
+   "valor": 20738327,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "n": 24,
+   "amostra": 24,
+   "valor": 4567544,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "n": 1860,
+   "amostra": 1000,
+   "valor": 5670828374,
+   "exato": false
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "n": 35,
+   "amostra": 35,
+   "valor": 55675206,
+   "exato": true
+  },
+  {
+   "mes": "2026-10",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "n": 16,
+   "amostra": 16,
+   "valor": 28655579,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 1,
+   "nome": "Leilão - Eletrônico",
+   "n": 172,
+   "amostra": 172,
+   "valor": 764112241,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 3,
+   "nome": "Concurso",
+   "n": 16,
+   "amostra": 16,
+   "valor": 27704459,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 4,
+   "nome": "Concorrência - Eletrônica",
+   "n": 4789,
+   "amostra": 1000,
+   "valor": 27716829873,
+   "exato": false
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 5,
+   "nome": "Concorrência - Presencial",
+   "n": 264,
+   "amostra": 264,
+   "valor": 15658447697,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 6,
+   "nome": "Pregão - Eletrônico",
+   "n": 31946,
+   "amostra": 1000,
+   "valor": 57064220306,
+   "exato": false
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 7,
+   "nome": "Pregão - Presencial",
+   "n": 701,
+   "amostra": 701,
+   "valor": 1249366311,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 8,
+   "nome": "Dispensa",
+   "n": 58670,
+   "amostra": 1000,
+   "valor": 3352573477,
+   "exato": false
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 9,
+   "nome": "Inexigibilidade",
+   "n": 19903,
+   "amostra": 1000,
+   "valor": 40053261664,
+   "exato": false
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 10,
+   "nome": "Manifestação de Interesse",
+   "n": 29,
+   "amostra": 29,
+   "valor": 56234431,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 11,
+   "nome": "Pré-qualificação",
+   "n": 24,
+   "amostra": 24,
+   "valor": 26164522,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 12,
+   "nome": "Credenciamento",
+   "n": 1705,
+   "amostra": 1000,
+   "valor": 6934151397,
+   "exato": false
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 13,
+   "nome": "Leilão - Presencial",
+   "n": 48,
+   "amostra": 48,
+   "valor": 32589073,
+   "exato": true
+  },
+  {
+   "mes": "2026-11",
+   "modalidade": 14,
+   "nome": "Inaplicabilidade da Licitação",
+   "n": 21,
+   "amostra": 21,
+   "valor": 15138419,
+   "exato": true
+  }
+ ],
+ "amparos_dispensa": {
+  "Lei 14.133/2021, Art. 75, II": 2344,
+  "Lei 14.133/2021, Art. 75, I": 279,
+  "Lei 14.133/2021, Art. 75, VIII": 143,
+  "Lei 13.303/2016, Art. 29, II": 35,
+  "Lei 14.133/2021, Art. 75, XV": 34,
+  "Lei 14.133/2021, Art. 75, IV, a": 31,
+  "Lei 14.133/2021, Art. 75, III, a": 23,
+  "Lei 14.133/2021, Art. 75, IX": 21,
+  "Lei 14.133/2021, Art. 75, IV, c": 21,
+  "Lei 11.947/2009, Art. 14, § 1º": 12,
+  "Lei 14.133/2021, Art. 1º, § 2º": 9,
+  "Lei 14.133/2021, Art. 75, IV, e": 7,
+  "Lei 14.133/2021, Art. 75, III, b": 5,
+  "outros": 27
+ },
+ "cobertura": [
+  {
+   "mes": "2026-09",
+   "paginas_falhas": 0
+  },
+  {
+   "mes": "2026-10",
+   "paginas_falhas": 0
+  },
+  {
+   "mes": "2026-11",
+   "paginas_falhas": 0
+  }
+ ],
+ "gerado": "2026-12-21T22:40:25.677Z",
+ "faixas_dispensa": [
+  {
+   "faixa": 0,
+   "n": 1377
+  },
+  {
+   "faixa": 1,
+   "n": 352
+  },
+  {
+   "faixa": 2,
+   "n": 180
+  },
+  {
+   "faixa": 3,
+   "n": 129
+  },
+  {
+   "faixa": 4,
+   "n": 92
+  },
+  {
+   "faixa": 5,
+   "n": 80
+  },
+  {
+   "faixa": 6,
+   "n": 61
+  },
+  {
+   "faixa": 7,
+   "n": 60
+  },
+  {
+   "faixa": 8,
+   "n": 48
+  },
+  {
+   "faixa": 9,
+   "n": 125
+  },
+  {
+   "faixa": 10,
+   "n": 24
+  }
+ ],
+ "dispensa_sem_inciso": 472
+}

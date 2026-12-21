@@ -96,19 +96,57 @@ function faixas(caixa, D) {
   caixa.append(svg);
   const nota = document.createElement("p");
   nota.className = "sub";
-  nota.textContent = `Base: ${num.format(D.faixas.brasil_total)} dispensas por valor com inciso identificado no Brasil (${num.format(D.faixas.brasil_sem_inciso)} dispensas sem o inciso I ou II no amparo legal ficam de fora) e ${num.format(D.faixas.portugal.reduce((a, f) => a + f.n, 0))} ajustes diretos por valor em Portugal.`;
+  nota.textContent = `Base: ${num.format(D.faixas.brasil_total)} dispensas por valor com inciso identificado na amostra do Brasil (${num.format(D.faixas.brasil_sem_inciso)} dispensas da amostra sem o inciso I ou II no amparo legal ficam de fora) e ${num.format(D.faixas.portugal.reduce((a, f) => a + f.n, 0))} ajustes diretos por valor em Portugal.`;
   caixa.append(nota);
+}
+
+function serie(caixa, D) {
+  const series = [["portugal", "Portugal (BASE)", "var(--pt)"], ["brasil", "Brasil (PNCP)", "var(--br)"]];
+  const partes = Object.fromEntries(series.map(([p]) => {
+    const porMes = {};
+    for (const x of D.serie[p]) {
+      if (x.familia === "venda") continue;
+      const m = (porMes[x.mes] ||= { direta: 0, total: 0 });
+      m.total += x.n;
+      if (x.familia === "direta") m.direta += x.n;
+    }
+    return [p, porMes];
+  }));
+  const meses = Object.keys(partes.brasil).filter((m) => partes.portugal[m] && partes.portugal[m].total > 0).sort();
+  if (!meses.length) { caixa.remove(); return; }
+  caixa.append(legenda(series.map(([, nome, cor]) => ({ nome, cor }))));
+  const W = 760, H = 250, esq = 44, dir = 20, base = 210, topo = 12;
+  const x = (i) => esq + (meses.length === 1 ? 0 : (i * (W - esq - dir)) / (meses.length - 1));
+  const y = (v) => base - (base - topo) * v;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": "Parte da contratação direta por mês" });
+  for (let t = 0; t <= 4; t++) {
+    svg.append(s("line", { x1: esq, x2: W - dir, y1: y(t / 4), y2: y(t / 4), stroke: "var(--grade)" }));
+    svg.append(s("text", { x: esq - 6, y: y(t / 4) + 4, "text-anchor": "end", class: "eixo" }, `${t * 25}%`));
+  }
+  meses.forEach((m, i) => { if (i % 3 === 0 || i === meses.length - 1) svg.append(s("text", { x: x(i), y: base + 18, "text-anchor": "middle", class: "eixo" }, `${m.slice(5)}/${m.slice(2, 4)}`)); });
+  for (const [p, nome, cor] of series) {
+    const v = meses.map((m) => partes[p][m].direta / partes[p][m].total);
+    svg.append(s("polyline", { points: v.map((q, i) => `${x(i)},${y(q)}`).join(" "), fill: "none", stroke: cor, "stroke-width": 2, "stroke-linejoin": "round" }));
+    v.forEach((q, i) => {
+      const alvo = s("circle", { cx: x(i), cy: y(q), r: 9, fill: "transparent" });
+      comDica(alvo, `${nome}, ${meses[i]}: ${pct(q)} (${num.format(partes[p][meses[i]].direta)} de ${num.format(partes[p][meses[i]].total)})`);
+      svg.append(s("circle", { cx: x(i), cy: y(q), r: 3, fill: cor, "pointer-events": "none" }), alvo);
+    });
+    svg.append(s("text", { x: x(meses.length - 1) - 4, y: y(v.at(-1)) - 9, "text-anchor": "end" }, pct(v.at(-1))));
+  }
+  caixa.append(svg);
 }
 
 function tabela(el, linhas, nome, pais) {
   const total = linhas.reduce((a, x) => a + x.n, 0);
   el.innerHTML = "";
+  const comValor = pais === "portugal";
   const cab = el.createTHead().insertRow();
-  for (const [t, c] of [[nome], ["Quantidade", "num"], ["%", "num"], ["Valor", "num"]]) { const th = document.createElement("th"); th.textContent = t; if (c) th.className = c; cab.append(th); }
+  for (const [t, c] of [[nome], ["Quantidade", "num"], ["%", "num"], ...(comValor ? [["Valor", "num"]] : [])]) { const th = document.createElement("th"); th.textContent = t; if (c) th.className = c; cab.append(th); }
   const corpo = el.createTBody();
   for (const x of linhas) {
     const r = corpo.insertRow();
-    for (const [v, c] of [[x.modalidade_nome || x.procedimento || "—"], [num.format(x.n), "num"], [pct(x.n / total), "num"], [moeda[pais].format(x.valor || 0), "num"]]) {
+    for (const [v, c] of [[x.modalidade_nome || x.procedimento || "—"], [num.format(x.n), "num"], [pct(x.n / total), "num"], ...(comValor ? [[moeda[pais].format(x.valor || 0), "num"]] : [])]) {
       const td = r.insertCell(); td.textContent = v; if (c) td.className = c;
     }
   }
@@ -119,12 +157,12 @@ async function iniciar() {
   const [a, b] = [D.meses[0], D.meses.at(-1)];
   document.getElementById("periodo").textContent = `Período comparado: ${a}${a !== b ? ` a ${b}` : ""}.`;
   barras100(document.getElementById("g-composicao"), D, "n");
-  barras100(document.getElementById("g-composicao-valor"), D, "valor");
+  serie(document.getElementById("g-serie"), D);
   faixas(document.getElementById("g-faixas"), D);
   tabela(document.getElementById("t-br"), D.detalhe.brasil, "Modalidade", "brasil");
   tabela(document.getElementById("t-pt"), D.detalhe.portugal, "Procedimento", "portugal");
-  const cob = (D.cobertura_pncp || []).map((c) => `${c.mes}: ${num.format(c.obtidos)} de ${num.format(c.esperados)}`).join("; ");
-  document.getElementById("fonte").textContent = (cob ? `Contratações do PNCP baixadas por mês (obtidas de esperadas): ${cob}. ` : "") + `Fontes: API de consulta do PNCP e dados abertos do portal BASE (IMPIC) via verificador de contratação pública. Gerado em ${D.gerado.slice(0, 10)}.`;
+  const cob = (D.cobertura_pncp || []).map((c) => `${c.mes}: ${num.format(c.contratacoes)} contratações, ${num.format(c.amostra)} lidas uma a uma`).join("; ");
+  document.getElementById("fonte").textContent = (cob ? `PNCP: o número de contratações por modalidade é o total informado pela API; as faixas da dispensa vêm de uma amostra de páginas sorteadas (até 1.000 registros por modalidade e mês), porque a API limita o ritmo de consultas. O valor do Brasil não é mostrado: estimado por amostra, ele oscila demais com poucos processos muito grandes. ${cob}. ` : "") + `Fontes: API de consulta do PNCP e dados abertos do portal BASE (IMPIC) via verificador de contratação pública. Gerado em ${D.gerado.slice(0, 10)}.`;
 }
 
 iniciar().catch(() => { document.querySelector("main").prepend(Object.assign(document.createElement("p"), { textContent: "Os dados ainda não foram gerados." })); });

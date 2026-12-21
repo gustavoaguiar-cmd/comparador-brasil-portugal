@@ -30,6 +30,11 @@ jobs:
         run: node --test tests/*.test.mjs
       - name: Lint e testes Python
         run: uv run --locked ruff check . && uv run --locked pytest -q tests/
+      - name: Dados reais (agregados do PNCP no repositório × BASE publicado pelo verificador)
+        run: |
+          if [ -f dados/pncp_agregado.json ]; then
+            uv run --locked python -m analise.brasil_portugal || echo "::warning::BASE indisponível; a página de dados fica sem atualização"
+          fi
       - name: Monta o site
         run: uv run --locked python site/construir.py
       - name: PDF de estudo

@@ -1,8 +1,8 @@
 name: dados
 
+# O PNCP passou a não responder às máquinas do GitHub (dezembro de 2026). Enquanto isso, os agregados vêm de
+# coleta/pncp_navegador.js, rodado numa conexão brasileira; este workflow fica para rodar à mão.
 on:
-  schedule:
-    - cron: "41 7 3 * *"
   workflow_dispatch:
 
 permissions:
@@ -61,12 +61,12 @@ jobs:
           path: dados/pncp
           merge-multiple: true
       - name: Indicadores Brasil × Portugal
-        run: uv run --locked python -m analise.brasil_portugal
+        run: uv run --locked python -m coleta.pncp agregar && uv run --locked python -m analise.brasil_portugal
       - name: Grava no repositório
         run: |
           git config user.name "Gustavo"
           git config user.email "ceticonv@gmail.com"
-          git add dados/brasil_portugal.json
+          git add dados/brasil_portugal.json dados/pncp_agregado.json
           git diff --cached --quiet || git commit -m "Dados: PNCP × BASE ($(date +%Y-%m-%d))"
           git push
       - name: Atualiza o site

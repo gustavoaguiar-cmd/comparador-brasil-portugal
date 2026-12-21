@@ -57,13 +57,23 @@ e o tipo de entidade, e vê lado a lado:
 
 As regras ficam em arquivos de dados (YAML) revisados à mão e cobertos por testes; o site só lê essas regras.
 
-## Etapa 4: dados reais
+## Etapa 4: dados reais (feita)
 
-- Coletar contratos do PNCP (API de consulta) e do BASE (dados.gov.pt, formato OCDS).
-- Normalizar para um esquema comum: entidade, fornecedor, procedimento, objeto (CPV × catálogo brasileiro), valor,
-  datas.
-- Indicadores comparáveis: participação de cada procedimento, contratação direta/ajuste direto, concentração de
-  fornecedores, contratos com valor perto dos limites, alterações de valor e prazo.
+Página "Dados reais" do site, refeita a cada publicação:
+
+- **Portugal:** o verificador de contratação pública baixa os contratos do portal BASE (dados.gov.pt) e publica
+  `comparavel.json` (contratos por mês e procedimento; ajustes diretos por valor em faixas do limite).
+- **Brasil:** `coleta/pncp_navegador.js` lê a API de consulta do PNCP a partir de uma conexão brasileira e grava só
+  agregados em `dados/pncp_agregado.json`: o total de contratações por modalidade e mês (exato, desde janeiro de 2025)
+  e, nos meses comparados, uma amostra de até 1.000 registros por modalidade (páginas sorteadas) para as faixas da
+  dispensa por valor (art. 75, I e II). A API limita o ritmo de consultas e deixou de responder às máquinas do GitHub
+  em dezembro de 2026; por isso a coleta é feita assim, devagar, e o resultado é versionado no repositório.
+  `coleta/pncp.py` (coleta completa em Parquet) continua no repositório para quando a API voltar a aceitar esse uso.
+- **Cruzamento:** `analise/brasil_portugal.py` junta os dois lados nos meses em comum: composição por tipo de
+  procedimento, parte da contratação direta mês a mês e distribuição da compra direta em relação ao limite.
+- Unidades diferentes (contratação no PNCP, contrato no BASE) e valores diferentes (estimado × contratual) estão
+  avisados na página. O valor do Brasil não é mostrado, porque a estimativa por amostra oscila com poucos processos
+  muito grandes.
 - Linguagem neutra: indicadores para análise, nunca acusação.
 
 ## Ferramentas (as mesmas do Projeto Congresso)

@@ -2,8 +2,8 @@
 
     uv run python -m analise.brasil_portugal
 
-Entradas: dados/pncp/contagens.json e dados/pncp/contratacoes_AAAA-MM.parquet (coleta/pncp.py) e a base de
-comparação publicada pelo verificador de contratação pública (portal BASE, Portugal).
+Entradas: dados/pncp_agregado.json (agregados do PNCP, por coleta/pncp.py agregar ou coleta/pncp_navegador.js) e a
+base de comparação publicada pelo verificador de contratação pública (portal BASE, Portugal).
 
 Cuidados de leitura, repetidos na página:
 - No PNCP a unidade é a contratação (o processo, que pode gerar vários contratos); no BASE é o contrato.
@@ -64,71 +64,56 @@ def carregar_base() -> dict:
 
 
 def main() -> None:
-    contagens = pl.DataFrame(json.loads((PNCP / "contagens.json").read_text()))
-    arquivos = sorted(PNCP.glob("contratacoes_*.parquet"))
-    br = pl.concat([pl.read_parquet(a) for a in arquivos], how="vertical_relaxed").with_columns(
-        mes=pl.col("data").str.slice(0, 7),
-        familia=pl.col("modalidade").replace_strict(FAMILIA_BR, default="outros"),
-    )
-    meses_br = sorted(br["mes"].unique().to_list())
+    agg = json.loads((RAIZ / "dados" / "pncp_agregado.json").read_text())
+    contagens = pl.DataFrame(agg["contagens"])
+    por_mod = pl.DataFrame(agg["por_modalidade"])
+    if "amostra" not in por_mod.columns:
+        por_mod = por_mod.with_columns(amostra=pl.col("n"))
+    por_mod = por_mod.with_columns(
+        familia=pl.col("modalidade").replace_strict(FAMILIA_BR, default="outros"))
+    meses_br = sorted(por_mod["mes"].unique().to_list())
     base = carregar_base()
     pt = pl.DataFrame(base["por_tipo"]).with_columns(
         familia=pl.col("procedimento").map_elements(familia_pt, return_dtype=pl.Utf8))
     meses = [m for m in meses_br if m in set(pt["mes"].to_list())]
 
-    def composicao_br():
-        x = br.filter(pl.col("mes").is_in(meses) & (pl.col("familia") != "venda"))
-        return x.group_by("familia").agg(n=pl.len(), valor=pl.col("valor_estimado").sum()).sort("familia").to_dicts()
-
-    def composicao_pt():
-        x = pt.filter(pl.col("mes").is_in(meses))
-        return x.group_by("familia").agg(n=pl.col("n").sum(), valor=pl.col("valor").sum()).sort("familia").to_dicts()
-
-    def modalidades_br():
-        x = br.filter(pl.col("mes").is_in(meses))
-        return x.group_by(["modalidade", "modalidade_nome"]).agg(n=pl.len(), valor=pl.col("valor_estimado").sum()) \
-            .sort("n", descending=True).to_dicts()
-
-    def procedimentos_pt():
-        x = pt.filter(pl.col("mes").is_in(meses))
-        return x.group_by("procedimento").agg(n=pl.col("n").sum(), valor=pl.col("valor").sum()) \
-            .sort("n", descending=True).to_dicts()
-
-    # Distribuição da dispensa por valor em relação ao limite (faixas de 10%).
-    disp = br.filter(pl.col("mes").is_in(meses) & (pl.col("modalidade") == 8)).with_columns(
-        inciso=pl.col("amparo").map_elements(inciso_dispensa, return_dtype=pl.Utf8),
-        ano=pl.col("mes").str.slice(0, 4).cast(pl.Int32),
-    ).filter(pl.col("inciso").is_not_null() & (pl.col("valor_estimado") > 0))
-    disp = disp.with_columns(
-        limite=pl.struct("ano", "inciso").map_elements(
-            lambda s: LIMITES_DISPENSA.get(s["ano"], LIMITES_DISPENSA[2026])[s["inciso"]], return_dtype=pl.Float64),
-    ).with_columns(faixa=(pl.col("valor_estimado") / pl.col("limite") * 10).floor().clip(0, 10).cast(pl.Int8))
-    faixas_br = disp.group_by("faixa").agg(n=pl.len()).sort("faixa").to_dicts()
+    br = por_mod.filter(pl.col("mes").is_in(meses))
+    composicao_br = br.filter(pl.col("familia") != "venda").group_by("familia").agg(
+        n=pl.col("n").sum(), valor=pl.col("valor").sum()).sort("familia").to_dicts()
+    ptm = pt.filter(pl.col("mes").is_in(meses))
+    composicao_pt = ptm.group_by("familia").agg(n=pl.col("n").sum(), valor=pl.col("valor").sum()).sort("familia").to_dicts()
+    modalidades_br = br.group_by(["modalidade"]).agg(
+        modalidade_nome=pl.col("nome").drop_nulls().first(), n=pl.col("n").sum(), valor=pl.col("valor").sum()
+    ).sort("n", descending=True).to_dicts()
+    procedimentos_pt = ptm.group_by("procedimento").agg(n=pl.col("n").sum(), valor=pl.col("valor").sum()) \
+        .sort("n", descending=True).to_dicts()
+    faixas_br = [f for f in agg["faixas_dispensa"] if f["n"]]
     faixas_pt = pl.DataFrame(base["faixas_ajuste_direto"]).filter(pl.col("mes").is_in(meses)).group_by("faixa") \
         .agg(n=pl.col("n").sum()).sort("faixa").to_dicts()
-
     serie_br = contagens.with_columns(familia=pl.col("modalidade").replace_strict(FAMILIA_BR, default="outros")) \
         .group_by(["mes", "familia"]).agg(n=pl.col("total").sum()).sort(["mes", "familia"]).to_dicts()
     serie_pt = pt.group_by(["mes", "familia"]).agg(n=pl.col("n").sum()).sort(["mes", "familia"]).filter(
         pl.col("mes") >= min(contagens["mes"])).to_dicts()
 
-    cobertura = [json.loads(a.read_text()) for a in sorted(PNCP.glob("cobertura_*.json"))]
-    SAIDA.write_text(json.dumps({
+    resultado = {
         "gerado": datetime.now(UTC).isoformat(timespec="minutes"),
+        "pncp_coletado": agg.get("gerado"),
         "meses": meses,
-        "cobertura_pncp": [c for c in cobertura if c["mes"] in meses],
-        "composicao": {"brasil": composicao_br(), "portugal": composicao_pt()},
-        "detalhe": {"brasil": modalidades_br(), "portugal": procedimentos_pt()},
+        "cobertura_pncp": [
+            {"mes": m, "contratacoes": int(g["n"].sum()), "amostra": int(g["amostra"].fill_null(g["n"]).sum()),
+             "paginas_falhas": next((c.get("paginas_falhas", 0) for c in agg.get("cobertura", []) if c["mes"] == m), 0)}
+            for m in meses for g in [por_mod.filter(pl.col("mes") == m)]],
+        "composicao": {"brasil": composicao_br, "portugal": composicao_pt},
+        "detalhe": {"brasil": modalidades_br, "portugal": procedimentos_pt},
         "faixas": {"brasil": faixas_br, "portugal": faixas_pt,
-                   "brasil_total": disp.height, "brasil_sem_inciso": int(
-                       br.filter(pl.col("mes").is_in(meses) & (pl.col("modalidade") == 8)).height - disp.height)},
+                   "brasil_total": sum(f["n"] for f in agg["faixas_dispensa"]),
+                   "brasil_sem_inciso": agg.get("dispensa_sem_inciso", 0)},
         "serie": {"brasil": serie_br, "portugal": serie_pt},
-    }, ensure_ascii=False, indent=1, default=float))
+    }
+    SAIDA.write_text(json.dumps(resultado, ensure_ascii=False, indent=1, default=float))
     print(f"meses comparados: {meses}")
-    print(json.dumps({"composicao_br": composicao_br(), "composicao_pt": composicao_pt(),
-                      "faixas_br": faixas_br, "faixas_pt": faixas_pt}, ensure_ascii=False, default=float)[:3000])
-    print("amparos mais comuns na dispensa:",
-          br.filter(pl.col("modalidade") == 8)["amparo"].value_counts(sort=True).head(8).to_dicts())
+    print(json.dumps({k: resultado[k] for k in ("composicao", "faixas", "cobertura_pncp")}, ensure_ascii=False,
+                     default=float)[:4000])
 
 
 if __name__ == "__main__":

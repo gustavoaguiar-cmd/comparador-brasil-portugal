@@ -2,6 +2,7 @@
 
     uv run python -m coleta.pncp contagens 2025-01 2026-11   # total de contratações por modalidade e mês
     uv run python -m coleta.pncp registros 2026-11           # todas as contratações publicadas no mês
+    uv run python -m coleta.pncp agregar                     # dados/pncp_agregado.json
 
 As contagens usam só o campo totalRegistros (uma consulta por modalidade e mês). Os registros completos de um mês
 ficam em dados/pncp/contratacoes_AAAA-MM.parquet, com as colunas necessárias para os indicadores.
@@ -136,6 +137,34 @@ def registros(mes: str) -> None:
     print(f"{mes}: {df.height} de {total} contratações ({df.height / max(total, 1):.1%}); páginas faltando: {faltando}")
 
 
+def agregar() -> None:
+    """Mesma estrutura de coleta/pncp_navegador.js, a partir dos ficheiros baixados por este coletor."""
+    from analise.brasil_portugal import LIMITES_DISPENSA, inciso_dispensa
+
+    df = pl.concat([pl.read_parquet(a) for a in sorted(SAIDA.glob("contratacoes_*.parquet"))], how="vertical_relaxed")
+    df = df.with_columns(mes=pl.col("data").str.slice(0, 7))
+    por_mod = df.group_by(["mes", "modalidade"]).agg(
+        nome=pl.col("modalidade_nome").first(), n=pl.len(), valor=pl.col("valor_estimado").fill_null(0).sum().round())
+    faixas = [0] * 11
+    sem = 0
+    for r in df.filter(pl.col("modalidade") == 8).iter_rows(named=True):
+        inc, v = inciso_dispensa(r["amparo"]), r["valor_estimado"] or 0
+        if not inc or v <= 0:
+            sem += 1
+            continue
+        lim = LIMITES_DISPENSA.get(int(r["mes"][:4]), LIMITES_DISPENSA[2026])[inc]
+        faixas[min(10, int(v / lim * 10))] += 1
+    cobertura = [json.loads(a.read_text()) for a in sorted(SAIDA.glob("cobertura_*.json"))]
+    (RAIZ / "dados" / "pncp_agregado.json").write_text(json.dumps({
+        "gerado": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "contagens": json.loads((SAIDA / "contagens.json").read_text()),
+        "por_modalidade": por_mod.to_dicts(),
+        "faixas_dispensa": [{"faixa": i, "n": n} for i, n in enumerate(faixas)],
+        "dispensa_sem_inciso": sem,
+        "cobertura": cobertura,
+    }, ensure_ascii=False))
+
+
 if __name__ == "__main__":
     modo, *args = sys.argv[1:]
     if modo == "contagens":
@@ -143,5 +172,7 @@ if __name__ == "__main__":
     elif modo == "registros":
         for m in args:
             registros(m)
+    elif modo == "agregar":
+        agregar()
     else:
         raise SystemExit(__doc__)

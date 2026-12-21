@@ -16,8 +16,10 @@ detalhes. O projeto compara as duas pontas de forma organizada e verificável:
    incluindo o papel dos tribunais de contas (TCU e Tribunal de Contas de Portugal, com a nova Lei 71/2026).
 2. **Proteção de dados:** LGPD (Lei 13.709/2018) × RGPD (Regulamento UE 2016/679) × Lei 58/2019, que executa o RGPD em
    Portugal.
-3. **Dados reais:** contratações publicadas no PNCP (Brasil) e no Portal BASE (Portugal), num formato comum para
-   comparar procedimentos, valores e prazos.
+3. **Dados reais:** contratações publicadas no PNCP (Brasil) e contratos do Portal BASE (Portugal) nos mesmos meses:
+   quanto vai por procedimento aberto, quanto por contratação direta e como a compra direta se distribui perto do
+   limite. Veja a página [Dados reais](https://gustavoaguiar-cmd.github.io/comparador-brasil-portugal/dados.html) e o
+   método em [docs/plano.md](docs/plano.md#etapa-4-dados-reais-feita).
 
 ## O que vai existir
 
