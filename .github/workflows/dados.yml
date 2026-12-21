@@ -1,0 +1,71 @@
+name: dados
+
+on:
+  schedule:
+    - cron: "41 7 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  contagens:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Contagens mensais do PNCP (desde 2025)
+        run: |
+          fim=$(date -d "$(date +%Y-%m-01) -1 day" +%Y-%m)
+          uv run --locked python -m coleta.pncp contagens 2025-01 "$fim"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pncp-contagens
+          path: dados/pncp/contagens.json
+
+  registros:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        atras: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Contratações de um mês
+        run: |
+          mes=$(date -d "$(date +%Y-%m-01) -${{ matrix.atras }} month" +%Y-%m)
+          uv run --locked python -m coleta.pncp registros "$mes"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pncp-registros-${{ matrix.atras }}
+          path: dados/pncp/contratacoes_*.parquet
+
+  agregar:
+    needs: [contagens, registros]
+    if: ${{ !cancelled() && needs.contagens.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pncp-*
+          path: dados/pncp
+          merge-multiple: true
+      - name: Indicadores Brasil × Portugal
+        run: uv run --locked python -m analise.brasil_portugal
+      - name: Grava no repositório
+        run: |
+          git config user.name "Gustavo"
+          git config user.email "ceticonv@gmail.com"
+          git add dados/brasil_portugal.json
+          git diff --cached --quiet || git commit -m "Dados: PNCP × BASE ($(date +%Y-%m-%d))"
+          git push
+      - name: Atualiza o site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yml --ref main

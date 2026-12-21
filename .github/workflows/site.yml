@@ -28,8 +28,8 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - name: Testes do simulador
         run: node --test tests/*.test.mjs
-      - name: Lint
-        run: uv run --locked ruff check .
+      - name: Lint e testes Python
+        run: uv run --locked ruff check . && uv run --locked pytest -q tests/
       - name: Monta o site
         run: uv run --locked python site/construir.py
       - name: PDF de estudo
