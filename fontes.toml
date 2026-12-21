@@ -86,3 +86,22 @@ id = "teste_dados_gov_ocds"
 pais = "dados"
 nome = "dados.gov.pt: conjunto OCDS do Portal BASE (teste de acesso)"
 url = "https://dados.gov.pt/api/1/datasets/ocds-portal-base-www-base-gov-pt/"
+
+# ---------------------------------------------------------------- Testes de formatos alternativos
+[[fonte]]
+id = "teste_rgpd_pdf"
+pais = "teste"
+nome = "RGPD em PDF (manifestação do Jornal Oficial)"
+url = "http://publications.europa.eu/resource/oj/JOL_2016_119_R_0001.POR.pdfa1a"
+
+[[fonte]]
+id = "teste_lei58_eli"
+pais = "teste"
+nome = "Lei 58/2019 pelo identificador ELI"
+url = "https://data.dre.pt/eli/lei/58/2019/08/08/p/dre/pt/html"
+
+[[fonte]]
+id = "teste_lei58_eli_pdf"
+pais = "teste"
+nome = "Lei 58/2019 pelo identificador ELI (PDF)"
+url = "https://data.dre.pt/eli/lei/58/2019/08/08/p/dre/pt/pdf"
