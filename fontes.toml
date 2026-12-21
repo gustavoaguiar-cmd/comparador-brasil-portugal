@@ -1,4 +1,5 @@
-# Fontes oficiais baixadas por coleta/leis.py. Endereços conferidos à mão; quando uma lei muda,
+# Fontes oficiais baixadas por coleta/leis.py. `renderizar = true`: a página monta o texto com
+# JavaScript (Diário da República), então é aberta num navegador sem janela. Endereços conferidos à mão; quando uma lei muda,
 # o endereço continua o mesmo e o manifesto registra a data e o SHA-256 da versão baixada.
 
 # ---------------------------------------------------------------- Portugal
@@ -7,31 +8,40 @@ id = "ccp_consolidado"
 pais = "pt"
 nome = "Código dos Contratos Públicos (versão consolidada)"
 url = "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34455475"
+renderizar = true
 
 [[fonte]]
 id = "lei_71_2026_tribunal_de_contas"
 pais = "pt"
 nome = "Lei 71/2026 (Organização e Processo do Tribunal de Contas)"
 url = "https://diariodarepublica.pt/dr/detalhe/lei/71-2026-1206154005"
+renderizar = true
 
 [[fonte]]
 id = "lei_58_2019_protecao_dados"
 pais = "pt"
 nome = "Lei 58/2019 (execução do RGPD)"
 url = "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
+renderizar = true
 
 # ---------------------------------------------------------------- União Europeia
+# Pelo Cellar, a interface oficial do Serviço de Publicações da UE para acesso automatizado
+# (o site eur-lex.europa.eu não atende programas).
 [[fonte]]
 id = "diretiva_2014_24"
 pais = "ue"
 nome = "Diretiva 2014/24/UE (contratos públicos)"
-url = "https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32014L0024"
+url = "https://publications.europa.eu/resource/celex/32014L0024"
+aceita = "application/xhtml+xml"
+idioma = "por"
 
 [[fonte]]
 id = "rgpd"
 pais = "ue"
 nome = "Regulamento (UE) 2016/679 (RGPD)"
-url = "https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32016R0679"
+url = "https://publications.europa.eu/resource/celex/32016R0679"
+aceita = "application/xhtml+xml"
+idioma = "por"
 
 # ---------------------------------------------------------------- Brasil
 [[fonte]]
