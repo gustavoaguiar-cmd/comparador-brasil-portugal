@@ -39,19 +39,27 @@ def meses(ini: str, fim: str) -> list[str]:
     return out
 
 
-def pegar(cliente: httpx.Client, params: dict) -> dict | None:
-    for tentativa in range(8):
+class Indisponivel(Exception):
+    pass
+
+
+def pegar(cliente: httpx.Client, params: dict, tentativas: int = 8) -> dict | None:
+    ultimo = ""
+    for tentativa in range(tentativas):
         try:
             r = cliente.get(API, params=params)
             if r.status_code == 204:
                 return None
-            if r.status_code in (429, 500, 502, 503, 504):
-                raise httpx.HTTPStatusError("temporário", request=r.request, response=r)
-            r.raise_for_status()
-            return r.json()
-        except httpx.HTTPError:
-            time.sleep(min(60, 5 * 2**tentativa))
-    raise RuntimeError(f"PNCP não respondeu: {params}")
+            if r.status_code < 400:
+                return r.json()
+            ultimo = f"HTTP {r.status_code}: {r.text[:200]}"
+            if r.status_code not in (408, 429, 500, 502, 503, 504):
+                raise Indisponivel(ultimo)
+        except (httpx.HTTPError, ValueError) as erro:
+            ultimo = f"{type(erro).__name__}: {erro}"
+        print(f"    tentativa {tentativa + 1}: {ultimo}", flush=True)
+        time.sleep(min(90, 5 * 2**tentativa))
+    raise Indisponivel(f"{ultimo} {params}")
 
 
 def contagens(ini: str, fim: str) -> None:
@@ -65,7 +73,7 @@ def contagens(ini: str, fim: str) -> None:
                 total = j.get("totalRegistros", 0) if j else 0
                 nome = (j["data"][0].get("modalidadeNome") if j and j.get("data") else None)
                 linhas.append({"mes": mes, "modalidade": cod, "nome": nome, "total": total})
-            print(mes, sum(x["total"] for x in linhas if x["mes"] == mes))
+            print(mes, sum(x["total"] for x in linhas if x["mes"] == mes), flush=True)
     SAIDA.mkdir(parents=True, exist_ok=True)
     (SAIDA / "contagens.json").write_text(json.dumps(linhas, ensure_ascii=False, indent=0))
 
@@ -93,6 +101,8 @@ def _linha(r: dict) -> dict:
 def registros(mes: str) -> None:
     d0, d1 = periodo(mes)
     linhas: list[dict] = []
+    faltando: dict[int, int] = {}
+    esperados: dict[int, int] = {}
     with httpx.Client(timeout=90, headers=CABECALHOS) as c:
         for cod in MODALIDADES:
             base = {"dataInicial": d0, "dataFinal": d1, "codigoModalidadeContratacao": cod, "tamanhoPagina": 50}
@@ -102,18 +112,28 @@ def registros(mes: str) -> None:
             total_paginas = primeira.get("totalPaginas", 1)
             linhas += [_linha(r) for r in primeira["data"]]
 
-            def pagina(p: int, base=base) -> list[dict]:
-                j = pegar(c, {**base, "pagina": p})
+            def pagina(p: int, base=base) -> list[dict] | None:
+                try:
+                    j = pegar(c, {**base, "pagina": p}, tentativas=6)
+                except Indisponivel:
+                    return None
                 return [_linha(r) for r in j["data"]] if j else []
 
-            with ThreadPoolExecutor(max_workers=4) as ex:
+            with ThreadPoolExecutor(max_workers=2) as ex:
                 for lote in ex.map(pagina, range(2, total_paginas + 1)):
-                    linhas += lote
-            print(f"{mes} modalidade {cod}: {total_paginas} páginas, {len(linhas)} registros acumulados")
+                    if lote is None:
+                        faltando[cod] = faltando.get(cod, 0) + 1
+                    else:
+                        linhas += lote
+            esperados[cod] = primeira.get("totalRegistros", 0)
+            print(f"{mes} modalidade {cod}: {total_paginas} páginas, {len(linhas)} registros acumulados", flush=True)
     SAIDA.mkdir(parents=True, exist_ok=True)
     df = pl.DataFrame(linhas, infer_schema_length=None).unique(subset=["id"])
     df.write_parquet(SAIDA / f"contratacoes_{mes}.parquet")
-    print(f"{mes}: {df.height} contratações")
+    total = sum(esperados.values())
+    (SAIDA / f"cobertura_{mes}.json").write_text(json.dumps(
+        {"mes": mes, "esperados": total, "obtidos": df.height, "paginas_faltando": faltando}))
+    print(f"{mes}: {df.height} de {total} contratações ({df.height / max(total, 1):.1%}); páginas faltando: {faltando}")
 
 
 if __name__ == "__main__":

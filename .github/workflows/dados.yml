@@ -26,10 +26,12 @@ jobs:
           path: dados/pncp/contagens.json
 
   registros:
+    needs: contagens
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         atras: [1, 2, 3]
     steps:
@@ -42,7 +44,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: pncp-registros-${{ matrix.atras }}
-          path: dados/pncp/contratacoes_*.parquet
+          path: |
+            dados/pncp/contratacoes_*.parquet
+            dados/pncp/cobertura_*.json
 
   agregar:
     needs: [contagens, registros]

@@ -112,9 +112,11 @@ def main() -> None:
     serie_pt = pt.group_by(["mes", "familia"]).agg(n=pl.col("n").sum()).sort(["mes", "familia"]).filter(
         pl.col("mes") >= min(contagens["mes"])).to_dicts()
 
+    cobertura = [json.loads(a.read_text()) for a in sorted(PNCP.glob("cobertura_*.json"))]
     SAIDA.write_text(json.dumps({
         "gerado": datetime.now(UTC).isoformat(timespec="minutes"),
         "meses": meses,
+        "cobertura_pncp": [c for c in cobertura if c["mes"] in meses],
         "composicao": {"brasil": composicao_br(), "portugal": composicao_pt()},
         "detalhe": {"brasil": modalidades_br(), "portugal": procedimentos_pt()},
         "faixas": {"brasil": faixas_br, "portugal": faixas_pt,

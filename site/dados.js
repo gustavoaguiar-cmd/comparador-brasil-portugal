@@ -123,7 +123,8 @@ async function iniciar() {
   faixas(document.getElementById("g-faixas"), D);
   tabela(document.getElementById("t-br"), D.detalhe.brasil, "Modalidade", "brasil");
   tabela(document.getElementById("t-pt"), D.detalhe.portugal, "Procedimento", "portugal");
-  document.getElementById("fonte").textContent = `Fontes: API de consulta do PNCP e dados abertos do portal BASE (IMPIC) via verificador de contratação pública. Gerado em ${D.gerado.slice(0, 10)}.`;
+  const cob = (D.cobertura_pncp || []).map((c) => `${c.mes}: ${num.format(c.obtidos)} de ${num.format(c.esperados)}`).join("; ");
+  document.getElementById("fonte").textContent = (cob ? `Contratações do PNCP baixadas por mês (obtidas de esperadas): ${cob}. ` : "") + `Fontes: API de consulta do PNCP e dados abertos do portal BASE (IMPIC) via verificador de contratação pública. Gerado em ${D.gerado.slice(0, 10)}.`;
 }
 
 iniciar().catch(() => { document.querySelector("main").prepend(Object.assign(document.createElement("p"), { textContent: "Os dados ainda não foram gerados." })); });
