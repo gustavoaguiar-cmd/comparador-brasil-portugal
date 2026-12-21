@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dados reais: PNCP × BASE · Comparador Brasil × Portugal</title>
+<meta name="description" content="Como Brasil e Portugal contratam na prática: procedimentos e contratação direta no PNCP e no portal BASE, no mesmo período.">
+<link rel="stylesheet" href="estilo.css">
+<style>
+  .viz-root {
+    --surface-1: #ffffff; --text-primary: #1c2230; --text-secondary: #5b6272; --grade: #e7e3da;
+    --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+    --pt: #1f5c99; --br: #c0662a;
+  }
+  .grafico { background: var(--surface-1); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px 10px; margin: 14px 0 6px; }
+  .grafico h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .grafico p.sub { margin: 0 0 10px; color: var(--text-secondary); font-size: .9rem; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .85rem; color: var(--text-primary); margin: 4px 0 8px; }
+  .legenda span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+  svg text { font: 12px var(--texto); fill: var(--text-primary); }
+  svg .eixo { fill: var(--text-secondary); }
+  .dica-flutuante { position: fixed; pointer-events: none; background: #1c2230; color: #fff; padding: 6px 9px; border-radius: 6px; font-size: .82rem; z-index: 10; max-width: 280px; }
+  .alerta-dados { background: #fff7e6; border-left: 4px solid #d39b2a; padding: 10px 14px; border-radius: 0 8px 8px 0; max-width: 85ch; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 860px) { .duas { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="largura">
+    <a class="marca" href="./">Comparador <span>Brasil × Portugal</span></a>
+    <nav>
+      <a href="./#simulador">Simulador</a>
+      <a href="dados.html">Dados reais</a>
+      <a href="./#comparativo">Comparativo</a>
+    </nav>
+  </div>
+</header>
+<main class="largura viz-root">
+  <section class="abertura" style="padding-left:0;padding-right:0">
+    <h1>Como os dois países contratam na prática</h1>
+    <p>Os mesmos meses no <strong>PNCP</strong> (Brasil) e no <strong>portal BASE</strong> (Portugal): quanto passa por
+    procedimento aberto, quanto vai por contratação direta e como os valores se distribuem perto do limite da compra
+    direta. <span id="periodo"></span></p>
+  </section>
+
+  <p class="alerta-dados"><strong>Leia com cuidado.</strong> No PNCP a unidade é a <em>contratação</em> (o processo,
+  que pode gerar vários contratos) e o valor é o <em>estimado</em>; no BASE a unidade é o <em>contrato</em> e o valor é o
+  preço contratual. O PNCP ainda não recebe tudo de todos os municípios; o BASE é obrigatório para todas as entidades.
+  As categorias também não são idênticas: ajuste direto e consulta prévia são procedimentos normais em Portugal,
+  enquanto dispensa e inexigibilidade são exceções no Brasil.</p>
+
+  <div class="grafico" id="g-composicao">
+    <h3>Composição por tipo de procedimento</h3>
+    <p class="sub">Percentual do número de contratações (Brasil) e de contratos (Portugal) no período.</p>
+  </div>
+  <div class="grafico" id="g-composicao-valor">
+    <h3>Composição pelo valor</h3>
+    <p class="sub">Percentual do valor no período (estimado no Brasil, contratual em Portugal).</p>
+  </div>
+  <div class="grafico" id="g-faixas">
+    <h3>Compra direta por valor, em relação ao limite</h3>
+    <p class="sub">Dispensa por valor no Brasil (art. 75, I e II) e ajuste direto por valor em Portugal (arts. 19.º e
+    20.º do CCP), em faixas de 10% do limite. Cada barra é a parte do total de cada país.</p>
+  </div>
+
+  <h2 class="secao">Os números</h2>
+  <div class="duas">
+    <div><h3>Brasil (PNCP), por modalidade</h3><div class="tabela"><table id="t-br"></table></div></div>
+    <div><h3>Portugal (BASE), por procedimento</h3><div class="tabela"><table id="t-pt"></table></div></div>
+  </div>
+  <p class="nota" id="fonte"></p>
+</main>
+<footer class="rodape"><div class="largura"><span>Comparador Brasil × Portugal · código aberto (MIT)</span>
+<a href="https://github.com/gustavoaguiar-cmd/comparador-brasil-portugal">GitHub</a></div></footer>
+<script type="module" src="dados.js"></script>
+</body>
+</html>

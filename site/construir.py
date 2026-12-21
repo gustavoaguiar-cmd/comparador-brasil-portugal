@@ -77,8 +77,11 @@ def pagina(md: Path) -> str:
 def main() -> None:
     shutil.rmtree(SAIDA, ignore_errors=True)
     (SAIDA / "comparativo").mkdir(parents=True)
-    for nome in ("index.html", "estilo.css", "app.js", "simulador.js"):
+    for nome in ("index.html", "estilo.css", "app.js", "simulador.js", "dados.html", "dados.js"):
         shutil.copy(SITE / nome, SAIDA / nome)
+    dados = RAIZ / "dados" / "brasil_portugal.json"
+    if dados.exists():
+        shutil.copy(dados, SAIDA / "brasil_portugal.json")
     shutil.copy(RAIZ / "regras" / "regras.json", SAIDA / "regras.json")
     (SAIDA / ".nojekyll").write_text("")
     for md in sorted((RAIZ / "docs" / "comparativo").glob("*.md")):
