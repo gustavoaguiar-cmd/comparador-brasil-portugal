@@ -1,0 +1,14 @@
+name: explorar
+on:
+  workflow_dispatch:
+    inputs:
+      mes:
+        default: "202511"
+jobs:
+  explorar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --locked python -m coleta.explorar_pncp ${{ inputs.mes }}
