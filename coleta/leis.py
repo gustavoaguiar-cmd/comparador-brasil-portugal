@@ -40,14 +40,23 @@ def extensao(tipo: str) -> str:
 def baixar(cliente: httpx.Client, fonte: dict) -> dict:
     registro = {"id": fonte["id"], "pais": fonte["pais"], "nome": fonte["nome"], "url": fonte["url"],
                 "quando": datetime.now(UTC).isoformat(timespec="seconds")}
+    cabecalhos = {}
+    if "aceita" in fonte:
+        cabecalhos["Accept"] = fonte["aceita"]
+    if "idioma" in fonte:
+        cabecalhos["Accept-Language"] = fonte["idioma"]
     try:
-        r = cliente.get(fonte["url"])
+        r = cliente.get(fonte["url"], headers=cabecalhos)
     except httpx.HTTPError as erro:
         return registro | {"ok": False, "erro": f"{type(erro).__name__}: {erro}"}
     registro |= {"status": r.status_code, "url_final": str(r.url), "tipo": r.headers.get("content-type", ""),
                  "bytes": len(r.content)}
     if r.status_code != 200 or not r.content:
         return registro | {"ok": False}
+    espera_pdf = fonte["url"].lower().endswith(".pdf") or "pdf" in fonte.get("aceita", "")
+    if espera_pdf and not r.content.startswith(b"%PDF"):
+        # Uma página de verificação ou de erro no lugar do documento não conta como baixada.
+        return registro | {"ok": False, "erro": "esperava um PDF e veio outra coisa"}
     destino = FONTES / fonte["pais"] / f"{fonte['id']}.{extensao(registro['tipo'])}"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_bytes(r.content)

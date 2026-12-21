@@ -54,7 +54,7 @@ aceita = "application/pdf"
 
 # ---------------------------------------------------------------- Brasil
 # Pelo texto atualizado (compilado) que o Centro de Documentação da Câmara dos Deputados
-# publica no Legin, e pela edição do Senado para a Constituição. O site do Planalto recusa
+# publica no Legin. O site do Planalto recusa
 # conexões das máquinas do GitHub, por isso não é usado aqui; ele segue em docs/fontes.md.
 [[fonte]]
 id = "lei_14133"
@@ -77,8 +77,8 @@ url = "https://www2.camara.leg.br/legin/fed/lei/1992/lei-8443-16-julho-1992-3652
 [[fonte]]
 id = "constituicao"
 pais = "br"
-nome = "Constituição Federal, edição do Senado compilada até a EC 139/2026"
-url = "https://www2.senado.leg.br/bdsf/bitstream/handle/id/864911/CF88_EC139_livro.pdf"
+nome = "Constituição Federal, texto atualizado pela Câmara"
+url = "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.pdf"
 
 # ---------------------------------------------------------------- Portais de dados (teste de acesso)
 [[fonte]]

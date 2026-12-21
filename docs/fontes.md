@@ -35,8 +35,7 @@ a data da versão usada.
 
 O Planalto é a referência para leitura. Para a coleta automática, que roda nas máquinas do
 GitHub (de onde o Planalto recusa conexões), o projeto usa o texto atualizado que a Câmara dos
-Deputados publica no [Legin](https://www2.camara.leg.br/legin) e a edição da Constituição
-compilada pelo Senado ([até a EC 139/2026](https://www2.senado.leg.br/bdsf/handle/id/864911)).
+Deputados publica no [Legin](https://www2.camara.leg.br/legin), inclusive o da Constituição.
 
 ## Dados abertos
 
