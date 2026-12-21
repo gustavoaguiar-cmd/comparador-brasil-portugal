@@ -33,6 +33,11 @@ a data da versão usada.
 | Lei 13.709/2018 (LGPD) | Proteção de dados pessoais | [planalto.gov.br](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) |
 | Lei Complementar 123/2006 | Tratamento diferenciado a microempresas e empresas de pequeno porte nas licitações | [planalto.gov.br](https://www.planalto.gov.br) |
 
+O Planalto é a referência para leitura. Para a coleta automática, que roda nas máquinas do
+GitHub (de onde o Planalto recusa conexões), o projeto usa o texto atualizado que a Câmara dos
+Deputados publica no [Legin](https://www2.camara.leg.br/legin) e a edição da Constituição
+compilada pelo Senado ([até a EC 139/2026](https://www2.senado.leg.br/bdsf/handle/id/864911)).
+
 ## Dados abertos
 
 | Fonte | O que traz | Onde |

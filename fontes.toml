@@ -53,29 +53,32 @@ url = "http://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01a
 aceita = "application/pdf"
 
 # ---------------------------------------------------------------- Brasil
+# Pelo texto atualizado (compilado) que o Centro de Documentação da Câmara dos Deputados
+# publica no Legin, e pela edição do Senado para a Constituição. O site do Planalto recusa
+# conexões das máquinas do GitHub, por isso não é usado aqui; ele segue em docs/fontes.md.
 [[fonte]]
 id = "lei_14133"
 pais = "br"
-nome = "Lei 14.133/2021 (licitações e contratos)"
-url = "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+nome = "Lei 14.133/2021 (licitações e contratos), texto atualizado pela Câmara"
+url = "https://www2.camara.leg.br/legin/fed/lei/2021/lei-14133-1-abril-2021-791222-normaatualizada-pl.pdf"
 
 [[fonte]]
 id = "lgpd"
 pais = "br"
-nome = "Lei 13.709/2018 (LGPD)"
-url = "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+nome = "Lei 13.709/2018 (LGPD), texto atualizado pela Câmara"
+url = "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.pdf"
 
 [[fonte]]
 id = "lei_8443_tcu"
 pais = "br"
-nome = "Lei 8.443/1992 (Lei Orgânica do TCU)"
-url = "https://www.planalto.gov.br/ccivil_03/leis/l8443.htm"
+nome = "Lei 8.443/1992 (Lei Orgânica do TCU), texto atualizado pela Câmara"
+url = "https://www2.camara.leg.br/legin/fed/lei/1992/lei-8443-16-julho-1992-365298-normaatualizada-pl.pdf"
 
 [[fonte]]
 id = "constituicao"
 pais = "br"
-nome = "Constituição Federal"
-url = "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+nome = "Constituição Federal, edição do Senado compilada até a EC 139/2026"
+url = "https://www2.senado.leg.br/bdsf/bitstream/handle/id/864911/CF88_EC139_livro.pdf"
 
 # ---------------------------------------------------------------- Portais de dados (teste de acesso)
 [[fonte]]
