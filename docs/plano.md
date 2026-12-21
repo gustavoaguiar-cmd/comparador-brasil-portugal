@@ -6,10 +6,12 @@ Baixar os textos consolidados de [fontes.md](fontes.md) para `fontes/`, cada um 
 origem, e convertê-los em texto dividido por artigo (um arquivo por lei, com número do artigo, epígrafe e texto). Assim
 cada linha do comparativo pode citar o artigo exato.
 
-Domínios que precisam estar liberados para a coleta: `diariodarepublica.pt`, `planalto.gov.br`, `eur-lex.europa.eu`,
-`pncp.gov.br`, `base.gov.pt`, `dados.gov.pt`.
+A coleta roda no GitHub Actions (`coleta/leis.py`, toda segunda-feira). Fontes: `data.dre.pt` (Portugal),
+`publications.europa.eu` (União Europeia), `camara.leg.br` (Brasil), `pncp.gov.br`, `base.gov.pt` e `dados.gov.pt`.
 
 ## Etapa 2: o comparativo (revisão jurídica do autor)
+
+Os temas prontos ficam em [comparativo/](comparativo/README.md).
 
 Uma tabela por tema, sempre com o artigo de cada lado e uma nota curta sobre a diferença prática.
 

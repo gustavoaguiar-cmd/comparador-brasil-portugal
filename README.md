@@ -2,8 +2,8 @@
 
 **Contratação pública e proteção de dados, lei a lei, nos dois países.**
 
-> Projeto em construção. Este repositório começa pelo plano e pela lista de fontes; o comparativo e o sistema vêm em
-> seguida.
+> Projeto em construção. Os textos oficiais já estão em [`fontes/`](fontes) e o primeiro tema do comparativo,
+> [procedimentos e limites de valor](docs/comparativo/procedimentos-e-valores.md), está em revisão.
 
 ## A ideia
 
@@ -26,7 +26,7 @@ detalhes. O projeto compara as duas pontas de forma organizada e verificável:
   mínimos, se há visto prévio ou comunicação ao tribunal de contas) com os artigos aplicáveis.
 - **Indicadores com dados abertos** do PNCP e do BASE, sempre como indicadores para análise, nunca como acusação.
 
-Veja o [plano detalhado](docs/plano.md) e a [lista de fontes](docs/fontes.md).
+Veja o [comparativo](docs/comparativo/README.md), o [plano detalhado](docs/plano.md) e a [lista de fontes](docs/fontes.md).
 
 ## Autor
 

@@ -19,7 +19,7 @@ url = "https://data.dre.pt/eli/lei/71/2026/12/18/p/dre/pt/pdf"
 [[fonte]]
 id = "lei_30_2021_medidas_especiais"
 pais = "pt"
-nome = "Lei 30/2021 (medidas especiais de contratação pública)"
+nome = "Lei 30/2021 (medidas especiais de contratação pública; arts. 2.º a 16.º revogados pelo DL 177/2026)"
 url = "https://data.dre.pt/eli/lei/30/2021/05/21/p/dre/pt/pdf"
 
 [[fonte]]
@@ -72,6 +72,12 @@ id = "lei_8443_tcu"
 pais = "br"
 nome = "Lei 8.443/1992 (Lei Orgânica do TCU), texto atualizado pela Câmara"
 url = "https://www2.camara.leg.br/legin/fed/lei/1992/lei-8443-16-julho-1992-365298-normaatualizada-pl.pdf"
+
+[[fonte]]
+id = "decreto_12807_2025_valores"
+pais = "br"
+nome = "Decreto 12.807/2025 (valores da Lei 14.133 para 2026), página do Diário Oficial no Legin"
+url = "https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12807-29-dezembro-2025-798615-anexo-pe.pdf"
 
 [[fonte]]
 id = "constituicao"
