@@ -1,73 +1,38 @@
 name: dados
 
-# O PNCP passou a não responder às máquinas do GitHub (dezembro de 2026). Enquanto isso, os agregados vêm de
-# coleta/pncp_navegador.js, rodado numa conexão brasileira; este workflow fica para rodar à mão.
+# Agregados do PNCP para a página "Dados reais", uma vez por mês. A API do PNCP só responde bem a um pedido por
+# vez, com pausa (coleta/pncp_mensal.py), então a execução leva perto de uma hora. O lado de Portugal (BASE) vem do
+# verificador de contratação pública e é cruzado na publicação do site.
 on:
+  schedule:
+    - cron: "17 5 4 * *"   # dia 4 de cada mês, 2h17 em Brasília
   workflow_dispatch:
 
 permissions:
   contents: write
   actions: write
 
-jobs:
-  contagens:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
-      - name: Contagens mensais do PNCP (desde 2025)
-        run: |
-          fim=$(date -d "$(date +%Y-%m-01) -1 day" +%Y-%m)
-          uv run --locked python -m coleta.pncp contagens 2025-01 "$fim"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: pncp-contagens
-          path: dados/pncp/contagens.json
+concurrency:
+  group: dados-pncp
+  cancel-in-progress: false
 
-  registros:
-    needs: contagens
+jobs:
+  pncp:
     runs-on: ubuntu-24.04
     timeout-minutes: 300
-    strategy:
-      fail-fast: false
-      max-parallel: 1
-      matrix:
-        atras: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
-      - name: Contratações de um mês
-        run: |
-          mes=$(date -d "$(date +%Y-%m-01) -${{ matrix.atras }} month" +%Y-%m)
-          uv run --locked python -m coleta.pncp registros "$mes"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: pncp-registros-${{ matrix.atras }}
-          path: |
-            dados/pncp/contratacoes_*.parquet
-            dados/pncp/cobertura_*.json
-
-  agregar:
-    needs: [contagens, registros]
-    if: ${{ !cancelled() && needs.contagens.result == 'success' }}
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: pncp-*
-          path: dados/pncp
-          merge-multiple: true
-      - name: Indicadores Brasil × Portugal
-        run: uv run --locked python -m coleta.pncp agregar && uv run --locked python -m analise.brasil_portugal
+      - name: Agregados do PNCP (contagens desde 2025 e os três últimos meses em detalhe)
+        run: uv run --locked python -m coleta.pncp_mensal
       - name: Grava no repositório
         run: |
           git config user.name "Gustavo"
           git config user.email "ceticonv@gmail.com"
-          git add dados/brasil_portugal.json dados/pncp_agregado.json
-          git diff --cached --quiet || git commit -m "Dados: PNCP × BASE ($(date +%Y-%m-%d))"
+          git add dados/pncp_agregado.json
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "Dados: agregados do PNCP ($(date +%Y-%m-%d))"
+          git pull --rebase -q
           git push
       - name: Atualiza o site
         env:

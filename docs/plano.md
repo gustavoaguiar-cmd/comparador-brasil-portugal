@@ -63,12 +63,12 @@ Página "Dados reais" do site, refeita a cada publicação:
 
 - **Portugal:** o verificador de contratação pública baixa os contratos do portal BASE (dados.gov.pt) e publica
   `comparavel.json` (contratos por mês e procedimento; ajustes diretos por valor em faixas do limite).
-- **Brasil:** `coleta/pncp_navegador.js` lê a API de consulta do PNCP a partir de uma conexão brasileira e grava só
-  agregados em `dados/pncp_agregado.json`: o total de contratações por modalidade e mês (exato, desde janeiro de 2025)
-  e, nos meses comparados, uma amostra de até 1.000 registros por modalidade (páginas sorteadas) para as faixas da
-  dispensa por valor (art. 75, I e II). A API limita o ritmo de consultas e deixou de responder às máquinas do GitHub
-  em dezembro de 2026; por isso a coleta é feita assim, devagar, e o resultado é versionado no repositório.
-  `coleta/pncp.py` (coleta completa em Parquet) continua no repositório para quando a API voltar a aceitar esse uso.
+- **Brasil:** `coleta/pncp_mensal.py` roda todo mês no GitHub Actions e grava só agregados em
+  `dados/pncp_agregado.json`: o total de contratações por modalidade e mês (exato, desde janeiro de 2025) e, nos três
+  últimos meses completos, uma amostra de até 1.000 registros por modalidade (páginas sorteadas) para as faixas da
+  dispensa por valor (art. 75, I e II). A API do PNCP limita o ritmo de consultas: com várias conexões ao mesmo tempo
+  deixa de responder, e com um pedido de cada vez responde normalmente. Por isso a coleta é sequencial e leva perto de
+  uma hora. `coleta/pncp_navegador.js` faz o mesmo num navegador, como reserva.
 - **Cruzamento:** `analise/brasil_portugal.py` junta os dois lados nos meses em comum: composição por tipo de
   procedimento, parte da contratação direta mês a mês e distribuição da compra direta em relação ao limite.
 - Unidades diferentes (contratação no PNCP, contrato no BASE) e valores diferentes (estimado × contratual) estão

@@ -1,8 +1,8 @@
 // Agregação do PNCP feita num navegador com conexão brasileira, devagar e por amostra.
 //
-// Por que existe: a API de consulta do PNCP limita o número de pedidos ("Limite de requisições excedido", HTTP 429)
-// e deixou de responder às máquinas do GitHub Actions. Este script roda numa aba aberta em pncp.gov.br, faz um
-// pedido de cada vez (com pausa) e devolve só agregados, gravados em dados/pncp_agregado.json:
+// Reserva de coleta/pncp_mensal.py, que roda todo mês no GitHub Actions: se a API do PNCP voltar a recusar as
+// máquinas do GitHub, este script roda numa aba aberta em pncp.gov.br, faz um pedido de cada vez (com pausa) e
+// devolve só agregados, no mesmo formato de dados/pncp_agregado.json:
 //   - contagens: total de contratações publicadas por modalidade e mês (campo totalRegistros, exato);
 //   - por_modalidade: para os meses detalhados, número exato e valor estimado; nas modalidades grandes o valor é
 //     estimado por amostra de páginas sorteadas (média da amostra × total), e o JSON guarda o tamanho da amostra;
