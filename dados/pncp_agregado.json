@@ -1,5 +1,6 @@
 {
- "metodo": "pncp_navegador.js",
+ "gerado": "2026-12-22T11:45:50+00:00",
+ "metodo": "coleta/pncp_mensal.py",
  "contagens": [
   {
    "mes": "2025-01",
@@ -1703,7 +1704,7 @@
    "mes": "2026-09",
    "modalidade": 4,
    "nome": "Concorrência - Eletrônica",
-   "total": 5105
+   "total": 5104
   },
   {
    "mes": "2026-09",
@@ -1799,7 +1800,7 @@
    "mes": "2026-10",
    "modalidade": 6,
    "nome": "Pregão - Eletrônico",
-   "total": 31605
+   "total": 31602
   },
   {
    "mes": "2026-10",
@@ -1817,7 +1818,7 @@
    "mes": "2026-10",
    "modalidade": 9,
    "nome": "Inexigibilidade",
-   "total": 20575
+   "total": 20574
   },
   {
    "mes": "2026-10",
@@ -1883,7 +1884,7 @@
    "mes": "2026-11",
    "modalidade": 6,
    "nome": "Pregão - Eletrônico",
-   "total": 31946
+   "total": 31945
   },
   {
    "mes": "2026-11",
@@ -1895,7 +1896,7 @@
    "mes": "2026-11",
    "modalidade": 8,
    "nome": "Dispensa",
-   "total": 58670
+   "total": 58669
   },
   {
    "mes": "2026-11",
@@ -1941,8 +1942,8 @@
    "nome": "Leilão - Eletrônico",
    "n": 166,
    "amostra": 166,
-   "valor": 194835346,
-   "exato": true
+   "exato": true,
+   "valor": 194835346
   },
   {
    "mes": "2026-09",
@@ -1950,17 +1951,17 @@
    "nome": "Concurso",
    "n": 8,
    "amostra": 8,
-   "valor": 17638786,
-   "exato": true
+   "exato": true,
+   "valor": 17638786
   },
   {
    "mes": "2026-09",
    "modalidade": 4,
    "nome": "Concorrência - Eletrônica",
-   "n": 5105,
+   "n": 5104,
    "amostra": 1000,
-   "valor": 35320733233,
-   "exato": false
+   "exato": false,
+   "valor": 20542605523
   },
   {
    "mes": "2026-09",
@@ -1968,8 +1969,8 @@
    "nome": "Concorrência - Presencial",
    "n": 312,
    "amostra": 312,
-   "valor": 5840802272,
-   "exato": true
+   "exato": true,
+   "valor": 5840802272
   },
   {
    "mes": "2026-09",
@@ -1977,8 +1978,8 @@
    "nome": "Pregão - Eletrônico",
    "n": 33200,
    "amostra": 1000,
-   "valor": 64211857972,
-   "exato": false
+   "exato": false,
+   "valor": 67538166472
   },
   {
    "mes": "2026-09",
@@ -1986,8 +1987,8 @@
    "nome": "Pregão - Presencial",
    "n": 741,
    "amostra": 741,
-   "valor": 1009926868,
-   "exato": true
+   "exato": true,
+   "valor": 1009926868
   },
   {
    "mes": "2026-09",
@@ -1995,8 +1996,8 @@
    "nome": "Dispensa",
    "n": 58075,
    "amostra": 1000,
-   "valor": 6520837543,
-   "exato": false
+   "exato": false,
+   "valor": 6192612151
   },
   {
    "mes": "2026-09",
@@ -2004,8 +2005,8 @@
    "nome": "Inexigibilidade",
    "n": 22577,
    "amostra": 1000,
-   "valor": 69640789672,
-   "exato": false
+   "exato": false,
+   "valor": 98989763488
   },
   {
    "mes": "2026-09",
@@ -2013,8 +2014,8 @@
    "nome": "Manifestação de Interesse",
    "n": 24,
    "amostra": 24,
-   "valor": 4349725,
-   "exato": true
+   "exato": true,
+   "valor": 4349725
   },
   {
    "mes": "2026-09",
@@ -2022,8 +2023,8 @@
    "nome": "Pré-qualificação",
    "n": 25,
    "amostra": 25,
-   "valor": 6398003,
-   "exato": true
+   "exato": true,
+   "valor": 6398003
   },
   {
    "mes": "2026-09",
@@ -2031,8 +2032,8 @@
    "nome": "Credenciamento",
    "n": 1920,
    "amostra": 1000,
-   "valor": 7940824545,
-   "exato": false
+   "exato": false,
+   "valor": 6955346111
   },
   {
    "mes": "2026-09",
@@ -2040,8 +2041,8 @@
    "nome": "Leilão - Presencial",
    "n": 44,
    "amostra": 44,
-   "valor": 29707495,
-   "exato": true
+   "exato": true,
+   "valor": 29707495
   },
   {
    "mes": "2026-09",
@@ -2049,8 +2050,8 @@
    "nome": "Inaplicabilidade da Licitação",
    "n": 9,
    "amostra": 9,
-   "valor": 113450938,
-   "exato": true
+   "exato": true,
+   "valor": 113450938
   },
   {
    "mes": "2026-10",
@@ -2058,8 +2059,8 @@
    "nome": "Leilão - Eletrônico",
    "n": 170,
    "amostra": 170,
-   "valor": 540406737,
-   "exato": true
+   "exato": true,
+   "valor": 540406737
   },
   {
    "mes": "2026-10",
@@ -2067,8 +2068,8 @@
    "nome": "Diálogo Competitivo",
    "n": 1,
    "amostra": 1,
-   "valor": 99800,
-   "exato": true
+   "exato": true,
+   "valor": 99800
   },
   {
    "mes": "2026-10",
@@ -2076,17 +2077,17 @@
    "nome": "Concurso",
    "n": 10,
    "amostra": 10,
-   "valor": 18880278,
-   "exato": true
+   "exato": true,
+   "valor": 18880278
   },
   {
    "mes": "2026-10",
    "modalidade": 4,
    "nome": "Concorrência - Eletrônica",
    "n": 5214,
-   "amostra": 1000,
-   "valor": 27164541828,
-   "exato": false
+   "amostra": 964,
+   "exato": false,
+   "valor": 25219221899
   },
   {
    "mes": "2026-10",
@@ -2094,17 +2095,17 @@
    "nome": "Concorrência - Presencial",
    "n": 261,
    "amostra": 261,
-   "valor": 34485435944,
-   "exato": true
+   "exato": true,
+   "valor": 34485435944
   },
   {
    "mes": "2026-10",
    "modalidade": 6,
    "nome": "Pregão - Eletrônico",
-   "n": 31605,
+   "n": 31602,
    "amostra": 1000,
-   "valor": 96742321906,
-   "exato": false
+   "exato": false,
+   "valor": 52786362125
   },
   {
    "mes": "2026-10",
@@ -2112,8 +2113,8 @@
    "nome": "Pregão - Presencial",
    "n": 626,
    "amostra": 626,
-   "valor": 2066288784,
-   "exato": true
+   "exato": true,
+   "valor": 2066288784
   },
   {
    "mes": "2026-10",
@@ -2121,17 +2122,17 @@
    "nome": "Dispensa",
    "n": 58515,
    "amostra": 1000,
-   "valor": 9530596645,
-   "exato": false
+   "exato": false,
+   "valor": 7627356457
   },
   {
    "mes": "2026-10",
    "modalidade": 9,
    "nome": "Inexigibilidade",
-   "n": 20575,
+   "n": 20574,
    "amostra": 1000,
-   "valor": 4719299930,
-   "exato": false
+   "exato": false,
+   "valor": 31249703358
   },
   {
    "mes": "2026-10",
@@ -2139,8 +2140,8 @@
    "nome": "Manifestação de Interesse",
    "n": 13,
    "amostra": 13,
-   "valor": 20738327,
-   "exato": true
+   "exato": true,
+   "valor": 20738327
   },
   {
    "mes": "2026-10",
@@ -2148,8 +2149,8 @@
    "nome": "Pré-qualificação",
    "n": 24,
    "amostra": 24,
-   "valor": 4567544,
-   "exato": true
+   "exato": true,
+   "valor": 4567544
   },
   {
    "mes": "2026-10",
@@ -2157,8 +2158,8 @@
    "nome": "Credenciamento",
    "n": 1860,
    "amostra": 1000,
-   "valor": 5670828374,
-   "exato": false
+   "exato": false,
+   "valor": 6019051145
   },
   {
    "mes": "2026-10",
@@ -2166,8 +2167,8 @@
    "nome": "Leilão - Presencial",
    "n": 35,
    "amostra": 35,
-   "valor": 55675206,
-   "exato": true
+   "exato": true,
+   "valor": 55675206
   },
   {
    "mes": "2026-10",
@@ -2175,8 +2176,8 @@
    "nome": "Inaplicabilidade da Licitação",
    "n": 16,
    "amostra": 16,
-   "valor": 28655579,
-   "exato": true
+   "exato": true,
+   "valor": 28655579
   },
   {
    "mes": "2026-11",
@@ -2184,8 +2185,8 @@
    "nome": "Leilão - Eletrônico",
    "n": 172,
    "amostra": 172,
-   "valor": 764112241,
-   "exato": true
+   "exato": true,
+   "valor": 764112241
   },
   {
    "mes": "2026-11",
@@ -2193,8 +2194,8 @@
    "nome": "Concurso",
    "n": 16,
    "amostra": 16,
-   "valor": 27704459,
-   "exato": true
+   "exato": true,
+   "valor": 27704459
   },
   {
    "mes": "2026-11",
@@ -2202,8 +2203,8 @@
    "nome": "Concorrência - Eletrônica",
    "n": 4789,
    "amostra": 1000,
-   "valor": 27716829873,
-   "exato": false
+   "exato": false,
+   "valor": 15796129938
   },
   {
    "mes": "2026-11",
@@ -2211,17 +2212,17 @@
    "nome": "Concorrência - Presencial",
    "n": 264,
    "amostra": 264,
-   "valor": 15658447697,
-   "exato": true
+   "exato": true,
+   "valor": 15658447697
   },
   {
    "mes": "2026-11",
    "modalidade": 6,
    "nome": "Pregão - Eletrônico",
-   "n": 31946,
+   "n": 31945,
    "amostra": 1000,
-   "valor": 57064220306,
-   "exato": false
+   "exato": false,
+   "valor": 117347007923
   },
   {
    "mes": "2026-11",
@@ -2229,17 +2230,17 @@
    "nome": "Pregão - Presencial",
    "n": 701,
    "amostra": 701,
-   "valor": 1249366311,
-   "exato": true
+   "exato": true,
+   "valor": 1249366311
   },
   {
    "mes": "2026-11",
    "modalidade": 8,
    "nome": "Dispensa",
-   "n": 58670,
+   "n": 58669,
    "amostra": 1000,
-   "valor": 3352573477,
-   "exato": false
+   "exato": false,
+   "valor": 3550429064
   },
   {
    "mes": "2026-11",
@@ -2247,8 +2248,8 @@
    "nome": "Inexigibilidade",
    "n": 19903,
    "amostra": 1000,
-   "valor": 40053261664,
-   "exato": false
+   "exato": false,
+   "valor": 65593966372
   },
   {
    "mes": "2026-11",
@@ -2256,8 +2257,8 @@
    "nome": "Manifestação de Interesse",
    "n": 29,
    "amostra": 29,
-   "valor": 56234431,
-   "exato": true
+   "exato": true,
+   "valor": 56234431
   },
   {
    "mes": "2026-11",
@@ -2265,17 +2266,17 @@
    "nome": "Pré-qualificação",
    "n": 24,
    "amostra": 24,
-   "valor": 26164522,
-   "exato": true
+   "exato": true,
+   "valor": 26164522
   },
   {
    "mes": "2026-11",
    "modalidade": 12,
    "nome": "Credenciamento",
    "n": 1705,
-   "amostra": 1000,
-   "valor": 6934151397,
-   "exato": false
+   "amostra": 955,
+   "exato": false,
+   "valor": 4223902375
   },
   {
    "mes": "2026-11",
@@ -2283,8 +2284,8 @@
    "nome": "Leilão - Presencial",
    "n": 48,
    "amostra": 48,
-   "valor": 32589073,
-   "exato": true
+   "exato": true,
+   "valor": 32589073
   },
   {
    "mes": "2026-11",
@@ -2292,25 +2293,87 @@
    "nome": "Inaplicabilidade da Licitação",
    "n": 21,
    "amostra": 21,
-   "valor": 15138419,
-   "exato": true
+   "exato": true,
+   "valor": 15138419
   }
  ],
+ "faixas_dispensa": [
+  {
+   "faixa": 0,
+   "n": 1392
+  },
+  {
+   "faixa": 1,
+   "n": 339
+  },
+  {
+   "faixa": 2,
+   "n": 168
+  },
+  {
+   "faixa": 3,
+   "n": 124
+  },
+  {
+   "faixa": 4,
+   "n": 119
+  },
+  {
+   "faixa": 5,
+   "n": 70
+  },
+  {
+   "faixa": 6,
+   "n": 42
+  },
+  {
+   "faixa": 7,
+   "n": 46
+  },
+  {
+   "faixa": 8,
+   "n": 47
+  },
+  {
+   "faixa": 9,
+   "n": 119
+  },
+  {
+   "faixa": 10,
+   "n": 28
+  }
+ ],
+ "dispensa_sem_inciso": 506,
  "amparos_dispensa": {
-  "Lei 14.133/2021, Art. 75, II": 2344,
-  "Lei 14.133/2021, Art. 75, I": 279,
-  "Lei 14.133/2021, Art. 75, VIII": 143,
-  "Lei 13.303/2016, Art. 29, II": 35,
-  "Lei 14.133/2021, Art. 75, XV": 34,
-  "Lei 14.133/2021, Art. 75, IV, a": 31,
-  "Lei 14.133/2021, Art. 75, III, a": 23,
+  "Lei 14.133/2021, Art. 75, II": 2314,
+  "Lei 14.133/2021, Art. 75, I": 280,
+  "Lei 13.303/2016, Art. 29, V": 2,
+  "Lei 13.303/2016, Art. 29, II": 29,
+  "Lei 14.133/2021, Art. 75, III, a": 34,
+  "Lei 14.133/2021, Art. 75, VIII": 169,
+  "Lei 14.133/2021, Art. 75, IV, a": 37,
+  "Lei 11.947/2009, Art. 14, § 1º": 7,
+  "Lei 14.133/2021, Art. 75, XI": 8,
   "Lei 14.133/2021, Art. 75, IX": 21,
-  "Lei 14.133/2021, Art. 75, IV, c": 21,
-  "Lei 11.947/2009, Art. 14, § 1º": 12,
-  "Lei 14.133/2021, Art. 1º, § 2º": 9,
-  "Lei 14.133/2021, Art. 75, IV, e": 7,
+  "Lei 14.133/2021, Art. 75, XV": 41,
+  "Lei 14.133/2021, Art. 75, X": 1,
+  "Lei 14.133/2021, Art. 75, VII": 2,
+  "Lei 14.133/2021, Art. 75, XIV": 1,
+  "Lei 14.133/2021, Art. 75, IV, j": 1,
+  "Lei 14.133/2021, Art. 75, IV, l": 1,
+  "Lei 14.133/2021, Art. 75, IV, c": 15,
   "Lei 14.133/2021, Art. 75, III, b": 5,
-  "outros": 27
+  "Lei 14.628/2023, Art. 4º": 7,
+  "Lei 14.133/2021, Art. 75, VI": 1,
+  "Lei 14.133/2021, Art. 1º, § 2º": 11,
+  "Lei 10.847/2004, Art. 6º": 3,
+  "Lei 14.133/2021, Art. 75, IV, e": 2,
+  "Lei 13.303/2016, Art. 29, XIV": 1,
+  "Lei 14.133/2021, Art. 75, IV, m": 1,
+  "Lei 13.303/2016, Art. 29, XIII": 3,
+  "Lei 14.133/2021, Art. 75, IV, i": 1,
+  "Lei 13.303/2016, Art. 29, I": 1,
+  "Lei 14.133/2021, Art. 75, XIII": 1
  },
  "cobertura": [
   {
@@ -2325,53 +2388,5 @@
    "mes": "2026-11",
    "paginas_falhas": 0
   }
- ],
- "gerado": "2026-12-21T22:40:25.677Z",
- "faixas_dispensa": [
-  {
-   "faixa": 0,
-   "n": 1377
-  },
-  {
-   "faixa": 1,
-   "n": 352
-  },
-  {
-   "faixa": 2,
-   "n": 180
-  },
-  {
-   "faixa": 3,
-   "n": 129
-  },
-  {
-   "faixa": 4,
-   "n": 92
-  },
-  {
-   "faixa": 5,
-   "n": 80
-  },
-  {
-   "faixa": 6,
-   "n": 61
-  },
-  {
-   "faixa": 7,
-   "n": 60
-  },
-  {
-   "faixa": 8,
-   "n": 48
-  },
-  {
-   "faixa": 9,
-   "n": 125
-  },
-  {
-   "faixa": 10,
-   "n": 24
-  }
- ],
- "dispensa_sem_inciso": 472
+ ]
 }
